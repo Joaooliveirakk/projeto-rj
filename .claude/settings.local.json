@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"^@keyframes\\\\|^\\\\..*{$\" \"C:\\\\Users\\\\Administrador\\\\remiziopage/src/index.css\")",
+      "Bash(npx vite:*)"
+    ]
+  }
+}
