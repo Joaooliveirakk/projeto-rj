@@ -2,9 +2,9 @@ import SiteLayout from '../components/layout/SiteLayout'
 import VerticalHero from '../components/dr-remizio-junior/VerticalHero'
 import AboutVRJ from '../components/dr-remizio-junior/AboutVRJ'
 import FrentesVRJ from '../components/dr-remizio-junior/FrentesVRJ'
-import DifferentialsVRJ from '../components/dr-remizio-junior/DifferentialsVRJ'
 import JourneyVRJ from '../components/dr-remizio-junior/JourneyVRJ'
 import CtaFinalVRJ from '../components/dr-remizio-junior/CtaFinalVRJ'
+import MobileStickyCTA from '../components/dr-remizio-junior/MobileStickyCTA'
 import { useRevealOnIntersect } from '../hooks/useRevealOnIntersect'
 import '../styles/vertical-dr-remizio.css'
 
@@ -16,14 +16,15 @@ export default function DrRemizioJunior() {
       pageClassName="vrj-page"
       navTheme="light"
       navShowPatientArea
+      navClinicMode
     >
       <>
         <VerticalHero />
         <AboutVRJ />
         <FrentesVRJ />
-        <DifferentialsVRJ />
         <JourneyVRJ />
         <CtaFinalVRJ />
+        <MobileStickyCTA />
       </>
     </SiteLayout>
   )

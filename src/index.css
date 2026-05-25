@@ -579,6 +579,7 @@ button {
    ═══════════════════════════════════════════════════════ */
 .hero {
   --hero-image-focus-x: 96%;
+  --hero-image-focus-y: center;
   --hero-image-scale: 1.03;
   position: relative;
   min-height: 100dvh;
@@ -602,7 +603,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: var(--hero-image-focus-x) center;
+  object-position: var(--hero-image-focus-x) var(--hero-image-focus-y);
   opacity: 0.46;
   filter: grayscale(0%) contrast(1.34) saturate(1.08) brightness(1.14);
   transform: scale(var(--hero-image-scale));
@@ -752,22 +753,23 @@ button {
 
 @media (max-width: 768px) {
   .hero {
-    --hero-image-focus-x: 78%;
+    --hero-image-focus-x: 88%;
+    --hero-image-focus-y: 20%;
     --hero-image-scale: 1.04;
-    min-height: auto;
+    min-height: 100svh;
     padding-top: 7.2rem;
     padding-bottom: 3.5rem;
   }
 
   .hero__bg img {
-    opacity: 0.34;
+    opacity: 0.52;
   }
 
   .hero__vignette {
     background:
-      linear-gradient(180deg, rgba(0, 0, 0, 0.58) 0%, rgba(0, 0, 0, 0.3) 30%, rgba(0, 0, 0, 0.48) 68%, rgba(0, 0, 0, 0.86) 100%),
-      linear-gradient(90deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.72) 46%, rgba(0, 0, 0, 0.3) 100%),
-      radial-gradient(ellipse 80% 76% at 80% 36%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.18) 56%, rgba(0, 0, 0, 0.68) 100%);
+      linear-gradient(180deg, rgba(0, 0, 0, 0.52) 0%, rgba(0, 0, 0, 0.22) 30%, rgba(0, 0, 0, 0.38) 68%, rgba(0, 0, 0, 0.82) 100%),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.54) 46%, rgba(0, 0, 0, 0.18) 100%),
+      radial-gradient(ellipse 80% 76% at 80% 36%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.12) 56%, rgba(0, 0, 0, 0.52) 100%);
   }
 
   .hero__headline {
@@ -795,7 +797,8 @@ button {
 
 @media (max-width: 480px) {
   .hero {
-    --hero-image-focus-x: 75%;
+    --hero-image-focus-x: 85%;
+    --hero-image-focus-y: 18%;
     --hero-image-scale: 1.045;
   }
 
@@ -809,8 +812,8 @@ button {
 
   .hero__vignette {
     background:
-      linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.34) 24%, rgba(0, 0, 0, 0.54) 70%, rgba(0, 0, 0, 0.9) 100%),
-      linear-gradient(90deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.78) 52%, rgba(0, 0, 0, 0.4) 100%);
+      linear-gradient(180deg, rgba(0, 0, 0, 0.56) 0%, rgba(0, 0, 0, 0.28) 24%, rgba(0, 0, 0, 0.46) 70%, rgba(0, 0, 0, 0.86) 100%),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.84) 0%, rgba(0, 0, 0, 0.6) 52%, rgba(0, 0, 0, 0.22) 100%);
   }
 }
 
@@ -1621,6 +1624,15 @@ button {
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--color-alabaster-ghost);
+}
+
+.footer__developer-logo {
+  width: clamp(3.25rem, 8vw, 4rem);
+  height: auto;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.35rem;
+  transform: translateY(-1px);
 }
 
 .footer__socials {

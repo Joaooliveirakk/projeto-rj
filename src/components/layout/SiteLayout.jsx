@@ -6,10 +6,11 @@ export default function SiteLayout({
   pageClassName,
   navTheme = 'dark',
   navShowPatientArea = false,
+  navClinicMode = false,
 }) {
   return (
     <div className={pageClassName}>
-      <Navbar theme={navTheme} showPatientArea={navShowPatientArea} />
+      <Navbar theme={navTheme} showPatientArea={navShowPatientArea} clinicMode={navClinicMode} />
       <main>{children}</main>
       <Footer />
     </div>

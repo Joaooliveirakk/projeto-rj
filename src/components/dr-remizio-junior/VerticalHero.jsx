@@ -60,7 +60,7 @@ export default function VerticalHero() {
               href={buildWhatsAppUrl(whatsappMessages.heroSchedule)}
               target="_blank"
               rel="noopener noreferrer"
-              className="vrj-btn vrj-btn--primary"
+              className="vrj-btn vrj-btn--hero-cta"
               aria-label={contactLinks.whatsappClinic.ariaLabel}
             >
               {contactLinks.whatsappClinic.label}

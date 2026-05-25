@@ -23,8 +23,9 @@ export const brandConfig = {
   logoAlt: 'RJ | Remízio Júnior',
   footerTagline:
     'Atendimento clínico, formação profissional e conteúdo autoral conectados pela atuação de Remízio Júnior.',
-  copyrightSuffix:
-    'Todos os direitos da marca reservados. Desenvolvido por ATO.',
+  copyrightSuffix: 'Todos os direitos da marca reservados. Desenvolvido por',
+  developerLogo: '/ato-lockup-horizontal.svg',
+  developerLogoAlt: 'ATO Sistemas em Movimento',
 }
 
 export const contactLinks = {

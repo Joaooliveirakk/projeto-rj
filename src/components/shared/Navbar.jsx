@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { brandConfig, chromeConfig, contactLinks } from '../../config/site'
-import { isRouteLive, primaryNavRoutes } from '../../config/routes'
+import { isRouteLive, primaryNavRoutes, siteRoutes } from '../../config/routes'
 
-export default function Navbar({ theme = 'dark', showPatientArea = false }) {
+export default function Navbar({ theme = 'dark', showPatientArea = false, clinicMode = false }) {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const location = useLocation()
@@ -49,6 +49,29 @@ export default function Navbar({ theme = 'dark', showPatientArea = false }) {
       </NavLink>
     ))
 
+  const renderClinicNav = (className, onClick) => (
+    <>
+      <NavLink
+        to="/"
+        end
+        onClick={onClick}
+        className={({ isActive }) =>
+          `${className}${isActive ? ` ${className}--active` : ''}`
+        }
+      >
+        Clínica
+      </NavLink>
+      <Link
+        to={siteRoutes.home.path}
+        onClick={onClick}
+        className={`${className} ${className}--ecosystem`}
+        aria-label="Universo RJ — hub completo"
+      >
+        Universo RJ
+      </Link>
+    </>
+  )
+
   return (
     <header
       className={`topbar ${scrolled ? 'scrolled' : ''} topbar--${theme} ${
@@ -70,14 +93,12 @@ export default function Navbar({ theme = 'dark', showPatientArea = false }) {
               className="topbar__logo"
             />
           </Link>
-
-          <span className="topbar__signature" aria-hidden="true">
-            {chromeConfig.signature}
-          </span>
         </div>
 
         <nav className="topbar__nav" aria-label="Navegação principal">
-          {renderNavLinks('topbar__nav-link')}
+          {clinicMode
+            ? renderClinicNav('topbar__nav-link')
+            : renderNavLinks('topbar__nav-link')}
         </nav>
 
         <div className="topbar__actions">
@@ -138,7 +159,9 @@ export default function Navbar({ theme = 'dark', showPatientArea = false }) {
         className={`topbar__mobile-panel${menuOpen ? ' is-open' : ''}`}
       >
         <nav className="topbar__mobile-nav" aria-label="Navegação mobile principal">
-          {renderNavLinks('topbar__mobile-link', () => setMenuOpen(false))}
+          {clinicMode
+            ? renderClinicNav('topbar__mobile-link', () => setMenuOpen(false))
+            : renderNavLinks('topbar__mobile-link', () => setMenuOpen(false))}
         </nav>
 
         <div className="topbar__mobile-meta">

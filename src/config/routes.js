@@ -8,14 +8,14 @@ export const siteRoutes = {
     key: 'home',
     title: 'Universo RJ',
     navLabel: 'Início',
-    path: '/',
+    path: '/universo',
     availability: routeAvailability.live,
   },
   drRemizioJunior: {
     key: 'drRemizioJunior',
     title: 'Dr. Remízio Júnior',
     navLabel: 'Clínica',
-    path: '/dr-remizio-junior',
+    path: '/',
     availability: routeAvailability.live,
   },
   autor: {
@@ -37,7 +37,8 @@ export const siteRoutes = {
     title: 'RJ Academy',
     navLabel: 'Academy',
     path: '/rj-academy',
-    availability: routeAvailability.live,
+    availability: routeAvailability.planned,
+    availabilityLabel: 'Em breve',
   },
 }
 
@@ -45,17 +46,17 @@ export const homeAnchors = [
   {
     key: 'hero',
     label: 'Início',
-    href: '/#hero',
+    href: '/universo#hero',
   },
   {
     key: 'assinatura',
     label: 'Visão sobre estética',
-    href: '/#assinatura',
+    href: '/universo#assinatura',
   },
   {
     key: 'frentes',
     label: 'Frentes de atuação',
-    href: '/#frentes',
+    href: '/universo#frentes',
   },
 ]
 
@@ -64,6 +65,7 @@ export const verticalRoutes = [
   siteRoutes.autor,
   siteRoutes.dermocosmetics,
   siteRoutes.rjAcademy,
+  siteRoutes.home,
 ]
 
 export const primaryNavRoutes = [
