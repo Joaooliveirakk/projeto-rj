@@ -38,9 +38,6 @@ export default function AboutFounder() {
           <ul className="founder__roles reveal d3" aria-label="Papéis de Remízio Júnior">
             {aboutFounderContent.roles.map((role) => (
               <li key={role.label} className="founder__role-item">
-                <span className="material-symbols-outlined founder__role-icon" aria-hidden="true">
-                  {role.icon}
-                </span>
                 <span>{role.label}</span>
               </li>
             ))}

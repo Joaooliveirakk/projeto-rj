@@ -37,6 +37,9 @@ export default function BrandClosing() {
           >
             <span>{hubClosingContent.primaryAction.label}</span>
           </a>
+          <p className="exploration__microcopy reveal d4">
+            Escolha a frente mais útil para você agora e continue a navegação com mais clareza.
+          </p>
         </div>
       </div>
     </section>

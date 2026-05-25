@@ -48,9 +48,6 @@ export default function Instructor() {
           <ul className="acad-instructor__credentials reveal d5" aria-label="Credenciais profissionais">
             {instructor.credentials.map((cred) => (
               <li key={cred} className="acad-instructor__credential">
-                <span className="material-symbols-outlined acad-instructor__cred-icon" aria-hidden="true">
-                  check_circle
-                </span>
                 {cred}
               </li>
             ))}

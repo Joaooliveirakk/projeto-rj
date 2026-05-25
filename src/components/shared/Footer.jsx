@@ -2,8 +2,6 @@ import { Link } from 'react-router-dom'
 import { brandConfig, contactLinks, footerSections } from '../../config/site'
 
 export default function Footer() {
-  const year = new Date().getFullYear()
-
   return (
     <footer className="footer" id="footer" role="contentinfo">
       <div className="footer__grid">
@@ -50,7 +48,8 @@ export default function Footer() {
 
       <div className="footer__bottom">
         <p className="footer__copyright">
-          Copyright {year} {brandConfig.legalName}. {brandConfig.copyrightSuffix}
+          Copyright {brandConfig.copyrightYear} {brandConfig.legalName}.{' '}
+          {brandConfig.copyrightSuffix}
         </p>
         <div className="footer__socials">
           <a

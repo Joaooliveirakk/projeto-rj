@@ -1,10 +1,10 @@
 function getYearLabel(book) {
-  return book.yearPending ? 'Ano em definição' : book.year
+  return book.yearPending ? 'Ano em definicao' : book.year
 }
 
 function getAuthorLabel(book) {
   if (!book.authorDisplay) {
-    return 'Remízio Júnior'
+    return 'Remizio Junior'
   }
 
   if (!book.authorType || book.authorType === 'Autor') {
@@ -27,7 +27,6 @@ export default function BookCoverMark({ book, featured = false }) {
           loading={featured ? 'eager' : 'lazy'}
         />
         <div className="autor-book-cover__image-overlay" aria-hidden="true" />
-        <span className="autor-book-cover__asset-label">{book.lineLabel}</span>
       </div>
     )
   }
@@ -35,7 +34,7 @@ export default function BookCoverMark({ book, featured = false }) {
   return (
     <div
       className={className}
-      aria-label={`${book.title}, representação editorial da capa em validação`}
+      aria-label={`${book.title}, representacao editorial da capa em validacao`}
     >
       <span className="autor-book-cover__line">{book.lineLabel}</span>
       <div className="autor-book-cover__title-wrap">

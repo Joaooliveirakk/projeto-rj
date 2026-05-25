@@ -42,9 +42,6 @@ export default function Curriculum() {
                 <ul className="acad-curriculum__topics">
                   {mod.topics.map((topic) => (
                     <li key={topic} className="acad-curriculum__topic">
-                      <span className="material-symbols-outlined acad-curriculum__topic-icon" aria-hidden="true">
-                        check
-                      </span>
                       {topic}
                     </li>
                   ))}

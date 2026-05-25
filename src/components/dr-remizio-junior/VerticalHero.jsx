@@ -1,52 +1,76 @@
-import { TextAnimate } from '../magicui/text-animate'
-import drDesktop from '../../../assets/images/dr1.png'
-import { LightRays } from '@/components/ui/light-rays'
 import {
   buildWhatsAppUrl,
   contactLinks,
   whatsappMessages,
 } from '../../config/site'
 import { drRemizioJuniorContent } from '../../content/drRemizioJunior'
+import heroLogoImage from '../../../mpd2ri69-Crie_uma_imagem_hiper-realista_e_202605191717.jpeg'
 
 export default function VerticalHero() {
-  return (
-    <section className="vrj-hero" aria-label="Introdução de Dr. Remízio Júnior">
-      <div className="vrj-hero__bg" aria-hidden="true">
-        <img src={drDesktop} alt="" loading="eager" />
-      </div>
-      <LightRays
-        aria-hidden="true"
-        className="vrj-light-rays vrj-light-rays--hero"
-        count={6}
-        color="rgba(255, 243, 214, 0.2)"
-        blur={52}
-        speed={18}
-        length="72vh"
-      />
-      <div className="vrj-hero__vignette" aria-hidden="true" />
+  const headlineParts = drRemizioJuniorContent.hero.headline.split(
+    /(naturalidade|crit[^ ,.]+)/gi,
+  )
 
-      <div className="vrj-hero__content">
-        <span className="vrj-hero__badge">{drRemizioJuniorContent.hero.badge}</span>
-        <TextAnimate
-          animation="blurIn"
-          as="h1"
-          by="word"
-          className="vrj-hero__headline"
-          segmentClassName="vrj-hero__headline-item"
-        >
-          {drRemizioJuniorContent.hero.headline}
-        </TextAnimate>
-        <p className="vrj-hero__sub">{drRemizioJuniorContent.hero.subheadline}</p>
-        <div className="vrj-hero__actions">
-          <a
-            href={buildWhatsAppUrl(whatsappMessages.heroSchedule)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="vrj-btn vrj-btn--primary"
-            aria-label={contactLinks.whatsappClinic.ariaLabel}
-          >
-            {contactLinks.whatsappClinic.label}
-          </a>
+  return (
+    <section className="vrj-hero" aria-label="Introducao de Dr. Remizio Junior">
+      <div className="vrj-hero__media-shell" aria-hidden="true">
+        <img
+          className="vrj-hero__image"
+          src={heroLogoImage}
+          alt=""
+        />
+      </div>
+
+      <div className="vrj-hero__overlay" aria-hidden="true" />
+
+      <div className="vrj-hero__content reveal">
+        <div className="vrj-hero__copy">
+          <span className="vrj-kicker vrj-hero__badge">
+            {drRemizioJuniorContent.hero.badge}
+          </span>
+
+          <h1 className="vrj-hero__headline">
+            {headlineParts.map((part, index) => {
+              const normalized = part.toLowerCase()
+
+              if (normalized === 'naturalidade' || normalized.startsWith('crit')) {
+                return (
+                  <span key={`${part}-${index}`} className="vrj-hero__headline-emphasis">
+                    {part}
+                  </span>
+                )
+              }
+
+              return <span key={`${part}-${index}`}>{part}</span>
+            })}
+          </h1>
+
+          <p className="vrj-hero__sub">
+            {drRemizioJuniorContent.hero.subheadline}
+          </p>
+
+          <ul className="vrj-hero__highlights" aria-label="Destaques do atendimento">
+            <li>Avaliação individual para entender o caso antes de indicar qualquer conduta.</li>
+            <li>Planejamento facial orientado por proporção, expressão e naturalidade.</li>
+            <li>Orientação clara sobre etapas, indicação e acompanhamento.</li>
+          </ul>
+
+          <div className="vrj-hero__actions">
+            <a
+              href={buildWhatsAppUrl(whatsappMessages.heroSchedule)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="vrj-btn vrj-btn--primary"
+              aria-label={contactLinks.whatsappClinic.ariaLabel}
+            >
+              {contactLinks.whatsappClinic.label}
+            </a>
+          </div>
+
+          <p className="vrj-hero__note">
+            Atendimento particular com escuta, planejamento e foco em resultados
+            naturais, proporcionais e coerentes com o seu rosto.
+          </p>
         </div>
       </div>
     </section>

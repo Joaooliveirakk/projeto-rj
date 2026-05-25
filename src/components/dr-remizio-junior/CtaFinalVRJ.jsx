@@ -1,4 +1,3 @@
-import { LightRays } from '@/components/ui/light-rays'
 import {
   buildWhatsAppUrl,
   contactLinks,
@@ -9,25 +8,21 @@ import { drRemizioJuniorContent } from '../../content/drRemizioJunior'
 export default function CtaFinalVRJ() {
   return (
     <section className="vrj-cta-closing" aria-label="Ação final">
-      <LightRays
-        aria-hidden="true"
-        className="vrj-light-rays vrj-light-rays--closing"
-        count={4}
-        color="rgba(196, 160, 82, 0.12)"
-        blur={44}
-        speed={20}
-        length="24rem"
-      />
       <div className="vrj-cta-closing__container reveal">
-        <h2 className="vrj-cta-closing__headline">
-          {drRemizioJuniorContent.closing.headlineStart}{' '}
-          <em>{drRemizioJuniorContent.closing.headlineEmphasis}</em>.
-        </h2>
-        <p className="vrj-cta-closing__sub">
-          {drRemizioJuniorContent.closing.subheadline}
-        </p>
+        <div className="vrj-cta-closing__copy">
+          <span className="vrj-kicker vrj-kicker--light">
+            Atendimento particular
+          </span>
+          <h2 className="vrj-cta-closing__headline">
+            {drRemizioJuniorContent.closing.headlineStart}{' '}
+            <em>{drRemizioJuniorContent.closing.headlineEmphasis}</em>.
+          </h2>
+          <p className="vrj-cta-closing__sub">
+            {drRemizioJuniorContent.closing.subheadline}
+          </p>
+        </div>
 
-        <div className="vrj-hero__actions">
+        <div className="vrj-cta-closing__actions">
           <a
             href={buildWhatsAppUrl(whatsappMessages.closingInfo)}
             target="_blank"

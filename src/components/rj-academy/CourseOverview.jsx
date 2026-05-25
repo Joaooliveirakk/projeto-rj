@@ -29,9 +29,6 @@ export default function CourseOverview() {
         <div className="acad-overview__pillars">
           {overview.pillars.map((pillar, i) => (
             <div key={pillar.title} className={`acad-overview__pillar reveal d${i + 1}`}>
-              <span className="material-symbols-outlined acad-overview__pillar-icon" aria-hidden="true">
-                {pillar.icon}
-              </span>
               <h3 className="acad-overview__pillar-title">{pillar.title}</h3>
               <p className="acad-overview__pillar-desc">{pillar.description}</p>
             </div>

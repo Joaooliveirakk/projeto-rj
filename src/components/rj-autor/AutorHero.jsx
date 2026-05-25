@@ -1,5 +1,4 @@
 import BookCoversCarousel from './BookCoversCarousel'
-import { TextAnimate } from '../magicui/text-animate'
 
 export default function AutorHero({ hero, books }) {
   return (
@@ -7,16 +6,9 @@ export default function AutorHero({ hero, books }) {
       <div className="autor-shell autor-hero__shell">
         <div className="autor-hero__main">
           <span className="autor-eyebrow reveal d1">{hero.eyebrow}</span>
-          <TextAnimate
-            animation="blurIn"
-            as="h1"
-            by="word"
-            id="autor-hero-title"
-            className="autor-hero__title reveal d2"
-            segmentClassName="autor-hero__title-item"
-          >
+          <h1 id="autor-hero-title" className="autor-hero__title reveal d2">
             {hero.headline}
-          </TextAnimate>
+          </h1>
           <p className="autor-hero__body reveal d3">{hero.subheadline}</p>
 
           <div className="autor-hero__actions reveal d4">
@@ -52,8 +44,8 @@ export default function AutorHero({ hero, books }) {
 
           <BookCoversCarousel books={books} />
 
-          <nav className="autor-hero__chapters" aria-label="Capítulos da página">
-            <span className="autor-hero__chapters-label">Percurso</span>
+          <nav className="autor-hero__chapters" aria-label="Capitulos da pagina">
+            <span className="autor-hero__chapters-label">Navegacao</span>
             <ul>
               {hero.chapterNav.map((item) => (
                 <li key={item.href}>

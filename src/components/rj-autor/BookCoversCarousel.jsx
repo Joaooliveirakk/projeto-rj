@@ -1,21 +1,21 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 
 function getYearLabel(book) {
-  return book.yearPending ? 'Ano em definição' : book.year
+  return book.yearPending ? 'Ano em definicao' : book.year
 }
 
 function getLineTone(book) {
   return {
-    academic: 'Acadêmica',
-    poetry: 'Poética',
+    academic: 'Academica',
+    poetry: 'Poetica',
     'children-nature': 'Infantil educativa',
-    'children-imagination': 'Infantil afetiva e imaginativa',
+    'children-imagination': 'Infantil afetiva',
   }[book.editorialLine]
 }
 
 function getAuthorLabel(book) {
   if (!book.authorDisplay) {
-    return 'Remízio Júnior'
+    return 'Remizio Junior'
   }
 
   if (!book.authorType || book.authorType === 'Autor') {
@@ -28,36 +28,8 @@ function getAuthorLabel(book) {
 export default function BookCoversCarousel({ books }) {
   const carouselBooks = books.filter((book) => book.coverImage)
   const [activeIndex, setActiveIndex] = useState(0)
-  const [isPaused, setIsPaused] = useState(false)
-  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false)
   const touchStartXRef = useRef(null)
   const touchCurrentXRef = useRef(null)
-
-  useEffect(() => {
-    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
-      return undefined
-    }
-
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const syncPreference = () => setPrefersReducedMotion(mediaQuery.matches)
-
-    syncPreference()
-    mediaQuery.addEventListener('change', syncPreference)
-
-    return () => mediaQuery.removeEventListener('change', syncPreference)
-  }, [])
-
-  useEffect(() => {
-    if (carouselBooks.length <= 1 || isPaused || prefersReducedMotion) {
-      return undefined
-    }
-
-    const intervalId = window.setInterval(() => {
-      setActiveIndex((currentIndex) => (currentIndex + 1) % carouselBooks.length)
-    }, 6800)
-
-    return () => window.clearInterval(intervalId)
-  }, [carouselBooks.length, isPaused, prefersReducedMotion])
 
   if (carouselBooks.length === 0) {
     return null
@@ -129,18 +101,10 @@ export default function BookCoversCarousel({ books }) {
   return (
     <div
       className="autor-hero-carousel"
-      aria-label="Carrossel editorial das obras RJ Autor"
+      aria-label="Selecao de obras RJ Autor"
       aria-roledescription="carousel"
       tabIndex={0}
       onKeyDown={handleKeyDown}
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-      onFocus={() => setIsPaused(true)}
-      onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) {
-          setIsPaused(false)
-        }
-      }}
     >
       <div
         className="autor-hero-carousel__viewport"
@@ -149,7 +113,7 @@ export default function BookCoversCarousel({ books }) {
         onTouchEnd={handleTouchEnd}
       >
         <div
-          className={`autor-hero-carousel__track${prefersReducedMotion ? ' autor-hero-carousel__track--reduced' : ''}`}
+          className="autor-hero-carousel__track"
           style={{ transform: `translateX(-${activeIndex * 100}%)` }}
         >
           {carouselBooks.map((book) => (
@@ -181,7 +145,7 @@ export default function BookCoversCarousel({ books }) {
             type="button"
             className="autor-hero-carousel__arrow"
             onClick={goToPrevious}
-            aria-label="Exibir capa anterior"
+            aria-label="Exibir obra anterior"
           >
             <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false">
               <path d="M12.75 4.5L7.25 10l5.5 5.5" />
@@ -192,7 +156,7 @@ export default function BookCoversCarousel({ books }) {
             type="button"
             className="autor-hero-carousel__arrow"
             onClick={goToNext}
-            aria-label="Exibir próxima capa"
+            aria-label="Exibir proxima obra"
           >
             <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false">
               <path d="M7.25 4.5L12.75 10l-5.5 5.5" />
@@ -210,16 +174,18 @@ export default function BookCoversCarousel({ books }) {
         </div>
 
         <div className="autor-hero-carousel__meta-foot">
-          <div className="autor-hero-carousel__dots" aria-label="Indicadores do carrossel">
+          <div className="autor-hero-carousel__index" aria-label="Selecionar obra">
             {carouselBooks.map((book, index) => (
               <button
                 key={book.id}
                 type="button"
-                className={`autor-hero-carousel__dot${index === activeIndex ? ' is-active' : ''}`}
+                className={`autor-hero-carousel__index-button${index === activeIndex ? ' is-active' : ''}`}
                 aria-label={`Ir para ${book.title}`}
                 aria-pressed={index === activeIndex}
                 onClick={() => goToIndex(index)}
-              />
+              >
+                {book.title}
+              </button>
             ))}
           </div>
 

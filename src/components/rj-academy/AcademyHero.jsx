@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { rjAcademyContent } from '../../content/rjAcademy'
-import { TextAnimate } from '../magicui/text-animate'
 
 export default function AcademyHero() {
   const { hero } = rjAcademyContent
@@ -18,18 +17,12 @@ export default function AcademyHero() {
                 aria-label={hero.leadParts.map((part) => part.text).join('')}
               >
                 {hero.leadParts.map((part, index) => (
-                  <TextAnimate
+                  <span
                     key={`${part.text}-${index}`}
-                    animation="blurIn"
-                    as="span"
-                    by="word"
-                    delay={index * 0.06}
                     className={`acad-hero__lead-segment${part.highlight ? ' acad-hero__lead-highlight' : ''}`}
-                    segmentClassName="acad-hero__lead-piece"
-                    accessible={false}
                   >
                     {part.text}
-                  </TextAnimate>
+                  </span>
                 ))}
               </div>
             </div>
@@ -63,9 +56,7 @@ export default function AcademyHero() {
 
                 {!hero.vsl.src && (
                   <div className="acad-hero__vsl-placeholder">
-                    <span className="material-symbols-outlined" aria-hidden="true">
-                      play_circle
-                    </span>
+                    <span className="acad-hero__vsl-placeholder-kicker">Em breve</span>
                     <strong>{hero.vsl.placeholderTitle}</strong>
                     <p>{hero.vsl.placeholderText}</p>
                   </div>

@@ -1,15 +1,12 @@
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowUpRightIcon } from 'lucide-react'
 import { isRouteLive } from '../../config/routes'
 import { hubPillars, hubPillarsIntro } from '../../content/hub'
 import { useRevealOnIntersect } from '../../hooks/useRevealOnIntersect'
-import { Badge } from '../ui/badge'
 import {
   Card,
   CardContent,
   CardDescription,
-  CardFooter,
   CardHeader,
   CardTitle,
 } from '../ui/card'
@@ -37,24 +34,14 @@ function PremiumCard({ pillar, index }) {
         </CardHeader>
       </CardContent>
 
-      <CardFooter className="frente-card__footer">
-        <Badge
-          variant="secondary"
-          className={`frente-card__action-badge${
-            routeIsLive ? '' : ' frente-card__action-badge--planned'
-          }`}
+      <div className="frente-card__footer">
+        <span
+          className={`frente-card__status${routeIsLive ? '' : ' frente-card__status--planned'}`}
           aria-hidden="true"
         >
-          {routeIsLive ? (
-            <>
-              Abrir
-              <ArrowUpRightIcon data-icon="inline-end" />
-            </>
-          ) : (
-            'Em breve'
-          )}
-        </Badge>
-      </CardFooter>
+          {routeIsLive ? 'Explorar' : 'Em breve'}
+        </span>
+      </div>
     </Card>
   )
 

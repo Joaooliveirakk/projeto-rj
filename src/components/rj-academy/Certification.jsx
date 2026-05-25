@@ -30,9 +30,6 @@ export default function Certification() {
           <ul className="acad-certification__details reveal d3" aria-label="O que o certificado inclui">
             {certification.details.map((detail) => (
               <li key={detail} className="acad-certification__detail">
-                <span className="material-symbols-outlined acad-certification__detail-icon" aria-hidden="true">
-                  verified
-                </span>
                 {detail}
               </li>
             ))}

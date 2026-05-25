@@ -5,6 +5,7 @@ export default function FrentesVRJ() {
     <section className="vrj-services" aria-labelledby="frentes-vrj-heading">
       <div className="vrj-services__container">
         <div className="vrj-services__header reveal">
+          <span className="vrj-kicker">Frentes de cuidado</span>
           <h2 id="frentes-vrj-heading" className="vrj-services__title">
             {drRemizioJuniorContent.services.titleStart}{' '}
             <em>{drRemizioJuniorContent.services.titleEmphasis}</em>
@@ -16,7 +17,10 @@ export default function FrentesVRJ() {
 
         <div className="vrj-services__list">
           {drRemizioJuniorContent.services.items.map((item, index) => (
-            <article className={`vrj-service-row reveal d${index + 1}`} key={item.title}>
+            <article
+              className={`vrj-service-row reveal d${index + 1}`}
+              key={item.title}
+            >
               <h3 className="vrj-service-row__title">{item.title}</h3>
               <p className="vrj-service-row__text">{item.desc}</p>
             </article>

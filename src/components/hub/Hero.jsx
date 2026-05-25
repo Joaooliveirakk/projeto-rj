@@ -1,10 +1,34 @@
+import { useEffect, useState } from 'react'
 import heroImage from '../../../assets/images/fotohero.png'
 import { hubHeroContent } from '../../content/hub'
-import { TextAnimate } from '../magicui/text-animate'
 
 export default function Hero() {
+  const [scrollBlur, setScrollBlur] = useState(0)
+
+  useEffect(() => {
+    const updateScrollBlur = () => {
+      const maxScroll = Math.max(window.innerHeight * 0.42, 1)
+      const progress = Math.min(window.scrollY / maxScroll, 1)
+      setScrollBlur(progress * 12)
+    }
+
+    updateScrollBlur()
+    window.addEventListener('scroll', updateScrollBlur, { passive: true })
+    window.addEventListener('resize', updateScrollBlur)
+
+    return () => {
+      window.removeEventListener('scroll', updateScrollBlur)
+      window.removeEventListener('resize', updateScrollBlur)
+    }
+  }, [])
+
   return (
-    <section className="hero" id="hero" aria-label="Hero institucional do Universo RJ">
+    <section
+      className="hero"
+      id="hero"
+      aria-label="Hub RJ, ponto de entrada para conhecer a atuação de Remízio Júnior"
+      style={{ '--hero-copy-blur': `${scrollBlur.toFixed(2)}px` }}
+    >
       <div className="hero__bg" aria-hidden="true">
         <img src={heroImage} alt="" loading="eager" />
         <div className="hero__vignette" />
@@ -15,27 +39,10 @@ export default function Hero() {
           className="hero__headline"
           aria-label={`${hubHeroContent.headlineStart} ${hubHeroContent.headlineEmphasis}`}
         >
-          <TextAnimate
-            animation="blurIn"
-            as="span"
-            by="word"
-            className="hero__headline-line"
-            segmentClassName="hero__headline-item"
-            accessible={false}
-          >
-            {hubHeroContent.headlineStart}
-          </TextAnimate>
-          <TextAnimate
-            animation="blurIn"
-            as="span"
-            by="word"
-            delay={0.18}
-            className="hero__headline-line hero__headline-line--accent"
-            segmentClassName="hero__headline-item"
-            accessible={false}
-          >
+          <span className="hero__headline-line">{hubHeroContent.headlineStart}</span>
+          <span className="hero__headline-line hero__headline-line--accent">
             {hubHeroContent.headlineEmphasis}
-          </TextAnimate>
+          </span>
         </h1>
 
         <p className="hero__sub">{hubHeroContent.subheadline}</p>

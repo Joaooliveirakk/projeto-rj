@@ -30,9 +30,6 @@ export default function TargetAudience() {
           <ul className="acad-audience__list reveal d3" aria-label="Profissionais elegiveis">
             {targetAudience.eligible.map((item) => (
               <li key={item} className="acad-audience__eligible">
-                <span className="material-symbols-outlined acad-audience__check" aria-hidden="true">
-                  check_circle
-                </span>
                 {item}
               </li>
             ))}
@@ -44,9 +41,6 @@ export default function TargetAudience() {
               <ul className="acad-audience__ideal-list" aria-label={targetAudience.idealForLabel}>
                 {targetAudience.idealFor.map((item) => (
                   <li key={item} className="acad-audience__ideal-item">
-                    <span className="material-symbols-outlined acad-audience__ideal-icon" aria-hidden="true">
-                      trending_up
-                    </span>
                     {item}
                   </li>
                 ))}

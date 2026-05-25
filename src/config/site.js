@@ -9,6 +9,8 @@ export const buildWhatsAppUrl = (message) =>
 export const whatsappMessages = {
   heroSchedule:
     'Olá, vim pelo site do Dr. Remízio Júnior e gostaria de agendar uma avaliação para procedimentos estéticos faciais.',
+  aboutAssessment:
+    'Olá, vim pela página do Dr. Remízio Júnior e gostaria de conversar sobre uma avaliação para entender qual procedimento facial faz mais sentido para mim.',
   closingInfo:
     'Olá, vim pelo site do Dr. Remízio Júnior e gostaria de receber mais informações sobre o atendimento e a melhor abordagem para o meu caso.',
 }
@@ -16,11 +18,13 @@ export const whatsappMessages = {
 export const brandConfig = {
   name: 'Universo RJ',
   legalName: 'RJ Ecossistema Digital',
+  copyrightYear: '2026',
   logo: logoMark,
   logoAlt: 'RJ | Remízio Júnior',
   footerTagline:
-    'Um ecossistema de cuidado, visão autoral e curadoria sob a assinatura de Remízio Júnior.',
-  copyrightSuffix: 'Todos os direitos da marca reservados.',
+    'Atendimento clínico, formação profissional e conteúdo autoral conectados pela atuação de Remízio Júnior.',
+  copyrightSuffix:
+    'Todos os direitos da marca reservados. Desenvolvido por ATO.',
 }
 
 export const contactLinks = {

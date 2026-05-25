@@ -1,10 +1,17 @@
-import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { ShineBorder } from '@/components/ui/shine-border'
+import { useEffect, useMemo, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { brandConfig, chromeConfig, contactLinks } from '../../config/site'
+import { isRouteLive, primaryNavRoutes } from '../../config/routes'
 
 export default function Navbar({ theme = 'dark', showPatientArea = false }) {
   const [scrolled, setScrolled] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false)
+  const location = useLocation()
+
+  const navRoutes = useMemo(
+    () => primaryNavRoutes.filter(isRouteLive),
+    []
+  )
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60)
@@ -12,51 +19,74 @@ export default function Navbar({ theme = 'dark', showPatientArea = false }) {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  useEffect(() => {
+    setMenuOpen(false)
+  }, [location.pathname])
+
+  useEffect(() => {
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false)
+      }
+    }
+
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [])
+
+  const renderNavLinks = (className, onClick) =>
+    navRoutes.map((route) => (
+      <NavLink
+        key={route.key}
+        to={route.path}
+        end
+        onClick={onClick}
+        className={({ isActive }) =>
+          `${className}${isActive ? ` ${className}--active` : ''}`
+        }
+      >
+        {route.navLabel ?? route.title}
+      </NavLink>
+    ))
+
   return (
     <header
-      className={`topbar ${scrolled ? 'scrolled' : ''} topbar--${theme}`}
+      className={`topbar ${scrolled ? 'scrolled' : ''} topbar--${theme} ${
+        menuOpen ? 'menu-open' : ''
+      }`}
       role="banner"
       aria-label="Topo institucional"
     >
       <div className="topbar__inner">
-        <Link
-          to="/"
-          className="topbar__brand"
-          aria-label={`${brandConfig.name}, página inicial`}
-        >
-          <img
-            src={brandConfig.logo}
-            alt={brandConfig.logoAlt}
-            className="topbar__logo"
-          />
-        </Link>
+        <div className="topbar__brand-lockup">
+          <Link
+            to="/"
+            className="topbar__brand"
+            aria-label={`${brandConfig.name}, página inicial`}
+          >
+            <img
+              src={brandConfig.logo}
+              alt={brandConfig.logoAlt}
+              className="topbar__logo"
+            />
+          </Link>
 
-        <span className="topbar__signature" aria-hidden="true">
-          {chromeConfig.signature}
-        </span>
+          <span className="topbar__signature" aria-hidden="true">
+            {chromeConfig.signature}
+          </span>
+        </div>
+
+        <nav className="topbar__nav" aria-label="Navegação principal">
+          {renderNavLinks('topbar__nav-link')}
+        </nav>
 
         <div className="topbar__actions">
           {showPatientArea && (
-            <div className="topbar__patient-area-shell">
-              <ShineBorder
-                aria-hidden="true"
-                className="topbar__patient-area-shine"
-                borderWidth={1.15}
-                duration={16}
-                shineColor="rgba(17, 17, 19, 0.88)"
-              />
-              <div className="topbar__patient-area">
-                <span
-                  className="topbar__patient-area-icon material-symbols-outlined"
-                  aria-hidden="true"
-                >
-                  lock
-                </span>
-                <span className="topbar__patient-area-text">
-                  {chromeConfig.patientArea.label}{' '}
-                  <em>{chromeConfig.patientArea.status}</em>
-                </span>
-              </div>
+            <div className="topbar__patient-area" aria-label="Área do paciente em breve">
+              <span className="topbar__patient-area-text">
+                {chromeConfig.patientArea.label}
+              </span>
+              <em>{chromeConfig.patientArea.status}</em>
             </div>
           )}
 
@@ -87,6 +117,48 @@ export default function Navbar({ theme = 'dark', showPatientArea = false }) {
                 stroke="none"
               />
             </svg>
+          </a>
+
+          <button
+            type="button"
+            className={`topbar__menu-toggle${menuOpen ? ' is-open' : ''}`}
+            aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
+            aria-expanded={menuOpen}
+            aria-controls="topbar-mobile-panel"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span />
+            <span />
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="topbar-mobile-panel"
+        className={`topbar__mobile-panel${menuOpen ? ' is-open' : ''}`}
+      >
+        <nav className="topbar__mobile-nav" aria-label="Navegação mobile principal">
+          {renderNavLinks('topbar__mobile-link', () => setMenuOpen(false))}
+        </nav>
+
+        <div className="topbar__mobile-meta">
+          {showPatientArea && (
+            <div className="topbar__patient-area topbar__patient-area--panel" aria-label="Área do paciente em breve">
+              <span className="topbar__patient-area-text">
+                {chromeConfig.patientArea.label}
+              </span>
+              <em>{chromeConfig.patientArea.status}</em>
+            </div>
+          )}
+
+          <a
+            href={contactLinks.instagram.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="topbar__mobile-social"
+            aria-label={contactLinks.instagram.ariaLabel}
+          >
+            Instagram
           </a>
         </div>
       </div>

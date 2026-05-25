@@ -7,18 +7,21 @@ export const siteRoutes = {
   home: {
     key: 'home',
     title: 'Universo RJ',
+    navLabel: 'Início',
     path: '/',
     availability: routeAvailability.live,
   },
   drRemizioJunior: {
     key: 'drRemizioJunior',
     title: 'Dr. Remízio Júnior',
+    navLabel: 'Clínica',
     path: '/dr-remizio-junior',
     availability: routeAvailability.live,
   },
   autor: {
     key: 'autor',
     title: 'RJ Autor',
+    navLabel: 'Autor',
     path: '/dr-remizio-junior/autor',
     availability: routeAvailability.live,
   },
@@ -32,6 +35,7 @@ export const siteRoutes = {
   rjAcademy: {
     key: 'rjAcademy',
     title: 'RJ Academy',
+    navLabel: 'Academy',
     path: '/rj-academy',
     availability: routeAvailability.live,
   },
@@ -40,17 +44,17 @@ export const siteRoutes = {
 export const homeAnchors = [
   {
     key: 'hero',
-    label: 'Entrada Institucional',
+    label: 'Início',
     href: '/#hero',
   },
   {
     key: 'assinatura',
-    label: 'Visão Central',
+    label: 'Visão sobre estética',
     href: '/#assinatura',
   },
   {
     key: 'frentes',
-    label: 'Frentes do Ecossistema',
+    label: 'Frentes de atuação',
     href: '/#frentes',
   },
 ]
@@ -60,6 +64,13 @@ export const verticalRoutes = [
   siteRoutes.autor,
   siteRoutes.dermocosmetics,
   siteRoutes.rjAcademy,
+]
+
+export const primaryNavRoutes = [
+  siteRoutes.home,
+  siteRoutes.drRemizioJunior,
+  siteRoutes.rjAcademy,
+  siteRoutes.autor,
 ]
 
 export function isRouteLive(route) {

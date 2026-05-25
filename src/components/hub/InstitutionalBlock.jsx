@@ -31,13 +31,6 @@ export default function InstitutionalBlock() {
           {institutionalBlockContent.body}
         </p>
 
-        <div className="signature__ornament reveal d4" aria-hidden="true">
-          <span className="signature__ornament-line" />
-          <span className="signature__ornament-mark">
-            {institutionalBlockContent.ornamentLabel}
-          </span>
-          <span className="signature__ornament-line" />
-        </div>
       </div>
     </section>
   )

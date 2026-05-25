@@ -85,8 +85,8 @@ export default function BooksLibrary({ section, books }) {
                   <div className="autor-library-card__purchase">
                     <PurchaseAction book={book} />
                     <span className="autor-library-card__support">{book.lineMicrocopy}</span>
+                    <span className="autor-library-card__status">{book.purchaseStatusLabel}</span>
                   </div>
-                  <span className="autor-status-pill">{book.purchaseStatusLabel}</span>
                 </div>
               </div>
             </article>

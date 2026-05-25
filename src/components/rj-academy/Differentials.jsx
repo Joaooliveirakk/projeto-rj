@@ -33,9 +33,6 @@ export default function Differentials() {
               className={`acad-differentials__item reveal d${Math.min(i + 1, 5)}`}
               role="listitem"
             >
-              <span className="material-symbols-outlined acad-differentials__icon" aria-hidden="true">
-                {item.icon}
-              </span>
               <h3 className="acad-differentials__item-title">{item.title}</h3>
               <p className="acad-differentials__item-desc">{item.description}</p>
             </div>
