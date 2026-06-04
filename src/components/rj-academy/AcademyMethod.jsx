@@ -31,7 +31,7 @@ export default function AcademyMethod() {
           <p className="acad-method__highlight-text">{methodology.highlight}</p>
         </aside>
 
-        <div className="acad-method__grid" role="list" aria-label="Etapas do metodo RJ Con7pt">
+        <div className="acad-method__grid" role="list" aria-label="Etapas do método RJ Con7pt">
           {methodology.steps.map((step, index) => (
             <article
               key={step.number}

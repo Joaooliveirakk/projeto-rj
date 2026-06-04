@@ -10,7 +10,7 @@ export default function AboutVRJ() {
     <section className="vrj-about" aria-label="Sobre Dr. Remízio Júnior">
       <div className="vrj-about__container reveal">
         <div className="vrj-about__image">
-          <img src={foto} alt="Dr. Remízio Júnior em atendimento" loading="lazy" />
+          <img src={foto} alt="Dr. Remízio Júnior em consulta" loading="lazy" />
         </div>
 
         <div className="vrj-about__content">
@@ -41,7 +41,7 @@ export default function AboutVRJ() {
               rel="noopener noreferrer"
               className="vrj-btn vrj-btn--primary"
             >
-              Agendar avaliação no WhatsApp
+              Marcar avaliação via WhatsApp
             </a>
           </div>
         </div>

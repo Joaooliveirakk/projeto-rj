@@ -7,11 +7,11 @@ import { drRemizioJuniorContent } from '../../content/drRemizioJunior'
 
 export default function CtaFinalVRJ() {
   return (
-    <section className="vrj-cta-closing" aria-label="Ação final">
+    <section className="vrj-cta-closing" aria-label="Chamada final para ação">
       <div className="vrj-cta-closing__container reveal">
         <div className="vrj-cta-closing__copy">
           <span className="vrj-kicker vrj-kicker--light">
-            Atendimento particular
+            Acompanhamento clínico
           </span>
           <h2 className="vrj-cta-closing__headline">
             {drRemizioJuniorContent.closing.headlineStart}{' '}

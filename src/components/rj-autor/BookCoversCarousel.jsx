@@ -1,13 +1,13 @@
 import { useRef, useState } from 'react'
 
 function getYearLabel(book) {
-  return book.yearPending ? 'Ano em definicao' : book.year
+  return book.yearPending ? 'Ano por definir' : book.year
 }
 
 function getLineTone(book) {
   return {
-    academic: 'Academica',
-    poetry: 'Poetica',
+    academic: 'Académica',
+    poetry: 'Poética',
     'children-nature': 'Infantil educativa',
     'children-imagination': 'Infantil afetiva',
   }[book.editorialLine]
@@ -15,7 +15,7 @@ function getLineTone(book) {
 
 function getAuthorLabel(book) {
   if (!book.authorDisplay) {
-    return 'Remizio Junior'
+    return 'Remízio Júnior'
   }
 
   if (!book.authorType || book.authorType === 'Autor') {
@@ -101,8 +101,8 @@ export default function BookCoversCarousel({ books }) {
   return (
     <div
       className="autor-hero-carousel"
-      aria-label="Selecao de obras RJ Autor"
-      aria-roledescription="carousel"
+      aria-label="Seleção de obras RJ Autor"
+      aria-roledescription="carrossel"
       tabIndex={0}
       onKeyDown={handleKeyDown}
     >
@@ -145,7 +145,7 @@ export default function BookCoversCarousel({ books }) {
             type="button"
             className="autor-hero-carousel__arrow"
             onClick={goToPrevious}
-            aria-label="Exibir obra anterior"
+            aria-label="Mostrar obra anterior"
           >
             <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false">
               <path d="M12.75 4.5L7.25 10l5.5 5.5" />
@@ -156,7 +156,7 @@ export default function BookCoversCarousel({ books }) {
             type="button"
             className="autor-hero-carousel__arrow"
             onClick={goToNext}
-            aria-label="Exibir proxima obra"
+            aria-label="Mostrar obra seguinte"
           >
             <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false">
               <path d="M7.25 4.5L12.75 10l-5.5 5.5" />
@@ -174,7 +174,7 @@ export default function BookCoversCarousel({ books }) {
         </div>
 
         <div className="autor-hero-carousel__meta-foot">
-          <div className="autor-hero-carousel__index" aria-label="Selecionar obra">
+          <div className="autor-hero-carousel__index" aria-label="Selecionar título">
             {carouselBooks.map((book, index) => (
               <button
                 key={book.id}

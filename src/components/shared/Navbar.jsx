@@ -65,7 +65,7 @@ export default function Navbar({ theme = 'dark', showPatientArea = false, clinic
         to={siteRoutes.home.path}
         onClick={onClick}
         className={`${className} ${className}--ecosystem`}
-        aria-label="Universo RJ — hub completo"
+        aria-label="Universo RJ — visão completa"
       >
         Universo RJ
       </Link>
@@ -78,7 +78,7 @@ export default function Navbar({ theme = 'dark', showPatientArea = false, clinic
         menuOpen ? 'menu-open' : ''
       }`}
       role="banner"
-      aria-label="Topo institucional"
+      aria-label="Cabeçalho institucional"
     >
       <div className="topbar__inner">
         <div className="topbar__brand-lockup">
@@ -103,7 +103,7 @@ export default function Navbar({ theme = 'dark', showPatientArea = false, clinic
 
         <div className="topbar__actions">
           {showPatientArea && (
-            <div className="topbar__patient-area" aria-label="Área do paciente em breve">
+            <div className="topbar__patient-area" aria-label="Área do paciente disponível em breve">
               <span className="topbar__patient-area-text">
                 {chromeConfig.patientArea.label}
               </span>
@@ -158,7 +158,7 @@ export default function Navbar({ theme = 'dark', showPatientArea = false, clinic
         id="topbar-mobile-panel"
         className={`topbar__mobile-panel${menuOpen ? ' is-open' : ''}`}
       >
-        <nav className="topbar__mobile-nav" aria-label="Navegação mobile principal">
+        <nav className="topbar__mobile-nav" aria-label="Navegação principal no telemóvel">
           {clinicMode
             ? renderClinicNav('topbar__mobile-link', () => setMenuOpen(false))
             : renderNavLinks('topbar__mobile-link', () => setMenuOpen(false))}
@@ -166,7 +166,7 @@ export default function Navbar({ theme = 'dark', showPatientArea = false, clinic
 
         <div className="topbar__mobile-meta">
           {showPatientArea && (
-            <div className="topbar__patient-area topbar__patient-area--panel" aria-label="Área do paciente em breve">
+            <div className="topbar__patient-area topbar__patient-area--panel" aria-label="Área do paciente disponível em breve">
               <span className="topbar__patient-area-text">
                 {chromeConfig.patientArea.label}
               </span>
@@ -181,7 +181,7 @@ export default function Navbar({ theme = 'dark', showPatientArea = false, clinic
             className="topbar__mobile-social"
             aria-label={contactLinks.instagram.ariaLabel}
           >
-            Instagram
+            Seguir no Instagram
           </a>
         </div>
       </div>

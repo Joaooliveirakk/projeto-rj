@@ -44,8 +44,8 @@ export default function AutorHero({ hero, books }) {
 
           <BookCoversCarousel books={books} />
 
-          <nav className="autor-hero__chapters" aria-label="Capitulos da pagina">
-            <span className="autor-hero__chapters-label">Navegacao</span>
+          <nav className="autor-hero__chapters" aria-label="Capítulos da página">
+            <span className="autor-hero__chapters-label">Navegação</span>
             <ul>
               {hero.chapterNav.map((item) => (
                 <li key={item.href}>

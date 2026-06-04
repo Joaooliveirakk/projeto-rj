@@ -27,7 +27,7 @@ export default function TargetAudience() {
         </div>
 
         <div className="acad-audience__body">
-          <ul className="acad-audience__list reveal d3" aria-label="Profissionais elegiveis">
+          <ul className="acad-audience__list reveal d3" aria-label="Profissionais elegíveis">
             {targetAudience.eligible.map((item) => (
               <li key={item} className="acad-audience__eligible">
                 {item}

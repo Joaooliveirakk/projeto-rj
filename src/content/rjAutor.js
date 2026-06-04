@@ -16,30 +16,30 @@ const books = [
     yearPending: false,
     editorialLine: 'poetry',
     lineLabel: 'Poesia',
-    lineTitle: 'Afeto, memoria e escuta',
+    lineTitle: 'Afeto, memória e escuta',
     lineMicrocopy: 'Ler com calma.',
     category: 'Poesia',
-    authorDisplay: 'Remizio Junior',
+    authorDisplay: 'Remízio Júnior',
     authorType: 'Autor',
-    relationshipToRJ: 'Eixo autoral da pagina',
+    relationshipToRJ: 'Eixo autoral da página',
     supportNote: '',
     featured: true,
     shortDescription:
-      'Livro de poesia construido a partir de cotidiano, afeto, memoria e observacao, com uma escrita direta e sensivel.',
+      'Livro de poesia construído a partir do quotidiano, do afeto, da memória e da observação, com uma escrita direta e sensível.',
     longDescription:
-      'Em Palavras Cantadas, a escrita de Remizio Junior se aproxima do que permanece depois da leitura: afeto, memoria, escuta e presenca.',
+      'Em Palavras Cantadas, a escrita de Remizio Junior aproxima-se do que permanece depois da leitura: afeto, memória, escuta e presença.',
     supportDescription:
-      'Uma entrada sensivel para o conjunto da obra.',
+      'Uma entrada sensível para o conjunto da obra.',
     credits: [],
     purchaseLinks: [],
-    purchaseStatusLabel: 'Canal oficial em atualizacao',
-    coverStatusLabel: 'Edicao em circulacao',
+    purchaseStatusLabel: 'Canal oficial em atualização',
+    coverStatusLabel: 'Edição em circulação',
     coverImage: palavrasCantadasCover,
     coverImageAlt:
-      'Livro Palavras Cantadas em composicao editorial frontal sobre superficie clara.',
+      'Livro Palavras Cantadas em composição editorial frontal sobre superfície clara.',
     editorialImage: palavrasCantadasEditorial,
     editorialImageAlt:
-      'Livro Palavras Cantadas em composicao editorial horizontal com partituras ao redor.',
+      'Livro Palavras Cantadas em composição editorial horizontal com partituras em redor.',
   },
   {
     id: 'bioquimica-geral-e-basica',
@@ -47,96 +47,96 @@ const books = [
     year: '2023',
     yearPending: false,
     editorialLine: 'academic',
-    lineLabel: 'Academica',
+    lineLabel: 'Académica',
     lineTitle: 'Clareza para formar',
     lineMicrocopy: 'Ensino objetivo.',
-    category: 'Ciencias da saude e biologicas',
-    authorDisplay: 'Remizio Junior',
+    category: 'Ciências da saúde e biológicas',
+    authorDisplay: 'Remízio Júnior',
     authorType: 'Autor',
-    relationshipToRJ: 'Eixo autoral da pagina',
+    relationshipToRJ: 'Eixo autoral da página',
     supportNote: '',
     featured: false,
     shortDescription:
-      'Obra voltada a estudantes das areas da saude e biologicas, organizada para apresentar fundamentos de bioquimica com clareza e utilidade didatica.',
+      'Obra dirigida a estudantes das áreas da saúde e das ciências biológicas, organizada para apresentar fundamentos de bioquímica com clareza e utilidade pedagógica.',
     longDescription:
-      'Livro tecnico que apresenta os fundamentos da bioquimica com estrutura objetiva, leitura clara e vocacao formativa.',
+      'Livro técnico que apresenta os fundamentos da bioquímica com estrutura objetiva, leitura clara e vocação formativa.',
     supportDescription:
-      'Base tecnica com leitura direta e didatica.',
+      'Base técnica com leitura direta e pedagógica.',
     credits: [],
     purchaseLinks: [],
-    purchaseStatusLabel: 'Canal oficial em atualizacao',
-    coverStatusLabel: 'Edicao em circulacao',
+    purchaseStatusLabel: 'Canal oficial em atualização',
+    coverStatusLabel: 'Edição em circulação',
     coverImage: bioquimicaGeralEBasicaCover,
     coverImageAlt:
-      'Livro Bioquimica Geral e Basica em composicao editorial sobre mesa de estudo.',
+      'Livro Bioquimica Geral e Basica em composição editorial sobre mesa de estudo.',
     editorialImage: bioquimicaGeralEBasicaEditorial,
     editorialImageAlt:
-      'Livro Bioquimica Geral e Basica em composicao horizontal com formulas ao redor.',
+      'Livro Bioquimica Geral e Basica em composição horizontal com fórmulas em redor.',
   },
   {
     id: 'um-dia-na-praia',
     title: 'Um Dia na Praia',
-    year: 'Em definicao',
+    year: 'Por definir',
     yearPending: true,
     editorialLine: 'children-nature',
     lineLabel: 'Infantil educativa',
     lineTitle: 'Natureza como descoberta',
     lineMicrocopy: 'Curiosidade em movimento.',
     category: 'Literatura infantil',
-    authorDisplay: 'Remizio Junior',
+    authorDisplay: 'Remízio Júnior',
     authorType: 'Autor',
-    relationshipToRJ: 'Eixo autoral da pagina',
+    relationshipToRJ: 'Eixo autoral da página',
     supportNote: '',
     featured: false,
     shortDescription:
-      'Obra infantil que aproxima a crianca da natureza e do oceano por meio de descoberta, curiosidade e educacao ambiental.',
+      'Obra infantil que aproxima a criança da natureza e do oceano através da descoberta, da curiosidade e da educação ambiental.',
     longDescription:
-      'Livro infantil voltado a descoberta do mundo natural, com observacao, ludicidade e uma relacao proxima com o ambiente.',
+      'Livro infantil orientado para a descoberta do mundo natural, com observação, ludicidade e uma relação próxima com o ambiente.',
     supportDescription:
-      'Infancia, natureza e leitura em chave de descoberta.',
-    credits: ['Ilustracoes de Ralph Prado'],
+      'Infância, natureza e leitura em chave de descoberta.',
+    credits: ['Ilustrações de Ralph Prado'],
     purchaseLinks: [],
-    purchaseStatusLabel: 'Canal oficial em atualizacao',
-    coverStatusLabel: 'Edicao em desenvolvimento',
+    purchaseStatusLabel: 'Canal oficial em atualização',
+    coverStatusLabel: 'Edição em desenvolvimento',
     coverImage: umDiaNaPraiaCover,
     coverImageAlt:
-      'Livro Um Dia na Praia em composicao editorial com ambientacao marinha.',
+      'Livro Um Dia na Praia em composição editorial com ambientação marinha.',
     editorialImage: umDiaNaPraiaEditorial,
     editorialImageAlt:
-      'Livro Um Dia na Praia em composicao editorial horizontal com corais e fundo marinho.',
+      'Livro Um Dia na Praia em composição editorial horizontal com corais e fundo marinho.',
   },
   {
     id: 'a-malta-da-quinta',
     title: 'A Malta da Quinta',
-    year: 'Em definicao',
+    year: 'Por definir',
     yearPending: true,
     editorialLine: 'children-imagination',
     lineLabel: 'Infantil afetiva',
-    lineTitle: 'Imaginacao em familia',
-    lineMicrocopy: 'Nova voz em formacao.',
+    lineTitle: 'Imaginação em família',
+    lineMicrocopy: 'Nova voz em formação.',
     category: 'Literatura infantil',
     authorDisplay: 'Louise Lasneau',
-    authorType: 'Autora mirim',
-    relationshipToRJ: 'Projeto apresentado com autoria propria',
-    supportNote: 'Com apoio editorial de Remizio Junior.',
-    badge: 'Autora mirim',
+    authorType: 'Autora jovem',
+    relationshipToRJ: 'Projeto apresentado com autoria própria',
+    supportNote: 'Com apoio editorial de Remízio Júnior.',
+    badge: 'Autora jovem',
     featured: false,
     shortDescription:
-      'Livro de Louise Lasneau, desenvolvido com apoio do pai, Remizio Junior, em torno de aventura, afeto e imaginacao.',
+      'Livro de Louise Lasneau, desenvolvido com o apoio do pai, Remizio Junior, em torno da aventura, do afeto e da imaginação.',
     longDescription:
-      'A Malta da Quinta apresenta a voz de Louise Lasneau em uma narrativa infantil marcada por aventura, imaginacao e vinculo afetivo, com Remizio Junior em papel de apoio editorial.',
+      'A Malta da Quinta apresenta a voz de Louise Lasneau numa narrativa infantil marcada por aventura, imaginação e vínculo afetivo, com Remizio Junior num papel de apoio editorial.',
     supportDescription:
-      'Uma presenca convidada, com autoria claramente assumida.',
+      'Uma presença convidada, com autoria claramente assumida.',
     credits: ['Autoria de Louise Lasneau', 'Apoio editorial de Remizio Junior'],
     purchaseLinks: [],
-    purchaseStatusLabel: 'Canal oficial em atualizacao',
-    coverStatusLabel: 'Edicao em desenvolvimento',
+    purchaseStatusLabel: 'Canal oficial em atualização',
+    coverStatusLabel: 'Edição em desenvolvimento',
     coverImage: aMaltaDaQuintaCover,
     coverImageAlt:
-      'Livro A Malta da Quinta em composicao editorial com atmosfera campestre.',
+      'Livro A Malta da Quinta em composição editorial com atmosfera campestre.',
     editorialImage: aMaltaDaQuintaEditorial,
     editorialImageAlt:
-      'Livro A Malta da Quinta em composicao editorial horizontal com cerca, feno e elementos campestres.',
+      'Livro A Malta da Quinta em composição editorial horizontal com cerca, feno e elementos campestres.',
   },
 ]
 
@@ -145,9 +145,9 @@ const featuredBook = books.find((book) => book.featured)
 export const rjAutorContent = {
   hero: {
     eyebrow: 'RJ Autor',
-    headline: 'Livros entre ciencia, formacao e imaginacao.',
+    headline: 'Livros entre ciência, formação e imaginação.',
     subheadline:
-      'Esta pagina reune a obra autoral de Remizio Junior em quatro frentes: poesia, formacao, literatura infantil e projetos compartilhados em familia. Cada titulo aparece com autoria clara, contexto editorial e lugar definido dentro do conjunto.',
+      'Esta página reúne a obra autoral de Remizio Junior em quatro frentes: poesia, formação, literatura infantil e projetos partilhados em família. Cada título surge com autoria clara, contexto editorial e lugar definido dentro do conjunto.',
     primaryAction: {
       label: 'Explorar a biblioteca',
       href: '#biblioteca',
@@ -163,10 +163,10 @@ export const rjAutorContent = {
     microcopy:
       'Uma biblioteca organizada para leitura, consulta e descoberta.',
     supportPanel: {
-      kicker: 'Direcao editorial',
-      title: 'Uma obra diversa, conduzida por um mesmo criterio.',
+      kicker: 'Direção editorial',
+      title: 'Uma obra diversa, conduzida pelo mesmo critério.',
       body:
-        'Mesmo quando muda o genero, a escrita preserva clareza, observacao e relacao humana com o leitor.',
+        'Mesmo quando muda de género, a escrita preserva clareza, observação e relação humana com o leitor.',
     },
     chapterNav: [
       {
@@ -186,121 +186,121 @@ export const rjAutorContent = {
         href: '#autor',
       },
     ],
-    asideLabel: 'Selecao de titulos',
+    asideLabel: 'Seleção de títulos',
     asideBody:
-      'Capas, cenas editoriais e informacoes essenciais para percorrer a obra sem excesso de ornamento.',
+      'Capas, cenas editoriais e informações essenciais para percorrer a obra sem excesso de ornamento.',
   },
   editorialLines: {
     eyebrow: 'Linhas da obra',
     title: 'Quatro entradas para a mesma obra.',
     intro:
-      'A pagina organiza os livros por frentes de leitura. Em vez de misturar tudo, cada linha mostra com clareza como o trabalho se desdobra e o que permanece constante entre os titulos.',
+      'A página organiza os livros por frentes de leitura. Em vez de misturar tudo, cada linha mostra com clareza como o trabalho se desdobra e o que permanece constante entre os títulos.',
     items: books.map((book) => ({
       id: book.editorialLine,
       lineLabel: book.lineLabel,
       title: book.lineTitle,
       description:
         book.editorialLine === 'academic'
-          ? 'Conteudo tecnico escrito para formar com objetividade, clareza e rigor.'
+          ? 'Conteúdo técnico escrito para formar com objetividade, clareza e rigor.'
           : book.editorialLine === 'poetry'
-            ? 'Textos guiados por memoria, escuta, cotidiano e permanencia do afeto.'
+            ? 'Textos orientados por memória, escuta, quotidiano e permanência do afeto.'
             : book.editorialLine === 'children-nature'
-              ? 'Leitura infantil voltada a descoberta da natureza e a curiosidade como aprendizado.'
-              : 'Projeto apresentado com autoria propria, em chave de aventura, afeto e imaginacao compartilhada.',
+              ? 'Leitura infantil orientada para a descoberta da natureza e para a curiosidade como aprendizagem.'
+              : 'Projeto apresentado com autoria própria, numa chave de aventura, afeto e imaginação partilhada.',
       microcopy: book.lineMicrocopy,
     })),
     closing:
-      'Generos diferentes, um criterio editorial continuo.',
+      'Géneros diferentes, um critério editorial contínuo.',
   },
   featuredSection: {
     eyebrow: 'Obra em destaque',
     title: featuredBook.title,
     intro:
-      'Palavras Cantadas abre a pagina por condensar a face mais intima da escrita.',
+      'Palavras Cantadas abre a página por condensar a face mais íntima da escrita.',
     paragraphs: [
       featuredBook.longDescription,
-      'O livro funciona como porta de entrada para a pagina porque apresenta o gesto mais sensivel da obra sem isolar o restante da biblioteca.',
+      'O livro funciona como porta de entrada para a página porque apresenta o gesto mais sensível da obra sem isolar o restante da biblioteca.',
     ],
     supportLabel: 'Leitura de entrada',
     supportCopy:
-      'O destaque inicial ajuda a situar o tom da pagina e o lugar da poesia dentro do conjunto.',
+      'O destaque inicial ajuda a situar o tom da página e o lugar da poesia dentro do conjunto.',
     primaryAction: {
       label: 'Comprar a obra',
     },
     secondaryAction: {
-      label: 'Explorar outros titulos',
+      label: 'Explorar outros títulos',
       href: '#biblioteca',
     },
     detailList: [
-      'Edicao publicada em 2024',
-      'Linha poetica',
-      'Canal oficial em atualizacao',
+      'Edição publicada em 2024',
+      'Linha poética',
+      'Canal oficial em atualização',
     ],
   },
   booksSection: {
     eyebrow: 'Biblioteca',
-    title: 'Titulos publicados e em desenvolvimento',
+    title: 'Títulos publicados e em desenvolvimento',
     intro:
-      'Cada obra aparece com autoria, linha editorial, descricao breve e status de disponibilidade, sem promessas artificiais e sem inflar o que ainda esta em percurso.',
+      'Cada obra surge com autoria, linha editorial, descrição breve e estado de disponibilidade, sem promessas artificiais nem exageros sobre o que ainda está em desenvolvimento.',
     closing:
-      'O eixo autoral permanece claro, enquanto projetos convidados entram com credito preciso.',
+      'O eixo autoral mantém-se claro, enquanto os projetos convidados entram com crédito preciso.',
   },
   aboutAuthor: {
     eyebrow: 'Sobre o autor',
-    title: 'Formacao tecnica, repertorio humano e escrita propria.',
+    title: 'Formação técnica, repertório humano e escrita própria.',
     paragraphs: [
-      'Remizio Junior constroi sua obra a partir de uma trajetoria em que ciencia, docencia, observacao da vida e sensibilidade literaria se fortalecem mutuamente.',
-      'Biologo, ecologo, professor, profissional de saude e autor, reune na escrita clareza de pensamento, base formativa e imaginacao sem perder proximidade humana.',
+      'Remízio Júnior constrói a sua obra a partir de uma trajetória em que ciência, docência, observação da vida e sensibilidade literária se reforçam mutuamente.',
+      'Biólogo, ecólogo, professor, profissional de saúde e autor, reúne na escrita clareza de pensamento, base formativa e imaginação sem perder proximidade humana.',
     ],
     note:
-      'Essa base nao entra como exibicao de curriculo. Ela aparece como origem de uma obra que atravessa conhecimento, poesia, infancia e descoberta com unidade.',
+      'Esta base não surge como exibição de currículo. Surge como origem de uma obra que atravessa conhecimento, poesia, infância e descoberta com unidade.',
     noteLabel: 'Base da escrita',
     image: {
       src: remizioJuniorFamilia,
       alt:
-        'Remizio Junior com a familia em retrato ao ar livre a beira-mar.',
+        'Remizio Junior com a família num retrato ao ar livre junto ao mar.',
       width: 1000,
       height: 1200,
       objectPosition: '50% 38%',
       kicker: 'Retrato autoral',
-      captionLabel: 'Dimensao humana da pagina',
+      captionLabel: 'Dimensão humana da página',
       caption:
-        'O retrato aproxima o visitante da parte afetiva que tambem sustenta a escrita.',
+        'O retrato aproxima o visitante da parte afetiva que também sustenta a escrita.',
     },
     credentialsIntro:
-      'Areas de atuacao que ampliam repertorio e ajudam a sustentar a unidade da obra.',
+      'Áreas de atuação que ampliam repertório e ajudam a sustentar a unidade da obra.',
     credentials: [
-      'Biologo',
-      'Ecologo',
+      'Biólogo',
+      'Ecólogo',
       'Professor',
-      'Profissional de saude',
+      'Profissional de saúde',
       'Autor',
     ],
     themesLabel: 'Temas recorrentes',
     themesIntro:
-      'Mesmo quando mudam o genero, o leitor ou a forma de entrada, alguns eixos continuam costurando os livros.',
+      'Mesmo quando mudam o género, o leitor ou a forma de entrada, alguns eixos continuam a ligar os livros.',
     themesAriaLabel: 'Temas centrais da obra de Remizio Junior',
     themes: [
       'Conhecimento',
       'Sensibilidade',
-      'Infancia',
+      'Infância',
       'Natureza',
-      'Imaginacao',
+      'Imaginação',
       'Afeto',
-      'Memoria',
+      'Memória',
     ],
   },
   closing: {
     eyebrow: 'Explorar a biblioteca',
-    title: 'Escolha por onde comecar.',
+    title: 'Escolha por onde começar.',
     description:
-      'A pagina reune os livros centrais e os projetos convidados com autoria clara, contexto editorial e informacoes objetivas de circulacao. Percorra os titulos no seu ritmo e acompanhe os canais oficiais quando cada obra estiver disponivel.',
+      'A página reúne os livros centrais e os projetos convidados com autoria clara, contexto editorial e informações objetivas de circulação. Percorra os títulos ao seu ritmo e acompanhe os canais oficiais quando cada obra estiver disponível.',
     primaryAction: {
       label: 'Ver a biblioteca',
       href: '#biblioteca',
     },
     secondaryAction: {
-      label: 'Rever o destaque',
+      label: 'Voltar ao destaque',
       href: '#destaque',
     },
   },

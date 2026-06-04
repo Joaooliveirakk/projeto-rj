@@ -1,31 +1,31 @@
-// TODO: Substituir os dados abaixo pelos depoimentos reais das pacientes.
+// TODO: Substituir os dados abaixo por testemunhos reais validados para publicação.
 // Estrutura de cada item: { text, initial, context }
 const testimonials = [
   {
-    text: 'Minha experiência foi completamente diferente do que eu esperava. A consulta foi longa, detalhada e o resultado ficou muito natural — ninguém percebeu que fiz algo, mas todos disseram que eu estava diferente.',
+    text: 'Inserir aqui um testemunho real validado para publicação, com foco na experiência da consulta, no processo e no resultado.',
     initial: 'A',
-    context: 'Paciente, harmonização facial',
+    context: 'Paciente — harmonização facial (exemplo de estrutura)',
   },
   {
-    text: 'O que mais me surpreendeu foi a honestidade. Ele explicou o que valia a pena fazer agora e o que poderia esperar. Me senti respeitada em cada etapa do processo.',
+    text: 'Inserir aqui um testemunho real validado para publicação, com destaque para a clareza da avaliação e para a segurança transmitida ao longo do acompanhamento.',
     initial: 'M',
-    context: 'Paciente, preenchimento e skincare',
+    context: 'Paciente — preenchimento e cuidados de pele (exemplo de estrutura)',
   },
   {
-    text: 'Fui com receio de sair com aquele resultado exagerado que a gente vê por aí. Saí exatamente como eu queria: com mais equilíbrio, mas ainda eu mesma.',
+    text: 'Inserir aqui um testemunho real validado para publicação, com ênfase na naturalidade do resultado e na adequação da abordagem ao caso.',
     initial: 'C',
-    context: 'Paciente, bioestimulação e contorno facial',
+    context: 'Paciente — bioestimulação e contorno facial (exemplo de estrutura)',
   },
 ]
 
 export default function TestimonialsVRJ() {
   return (
-    <section className="vrj-testimonials" aria-label="Depoimentos de pacientes">
+    <section className="vrj-testimonials" aria-label="Estrutura de testemunhos de pacientes">
       <div className="vrj-testimonials__container reveal">
         <div className="vrj-testimonials__header">
-          <span className="vrj-kicker">Experiências reais</span>
+          <span className="vrj-kicker">Testemunhos validados</span>
           <h2 className="vrj-testimonials__title">
-            O que dizem as <em>pacientes</em>
+            Espaço para <em>testemunhos</em>
           </h2>
         </div>
 

@@ -35,7 +35,7 @@ export const siteRoutes = {
   rjAcademy: {
     key: 'rjAcademy',
     title: 'RJ Academy',
-    navLabel: 'Academy',
+    navLabel: 'RJ Academy',
     path: '/rj-academy',
     availability: routeAvailability.planned,
     availabilityLabel: 'Em breve',
@@ -55,7 +55,7 @@ export const homeAnchors = [
   },
   {
     key: 'frentes',
-    label: 'Frentes de atuação',
+    label: 'Áreas de atuação',
     href: '/universo#frentes',
   },
 ]

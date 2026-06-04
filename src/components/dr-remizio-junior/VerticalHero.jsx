@@ -12,16 +12,21 @@ export default function VerticalHero() {
   )
 
   return (
-    <section className="vrj-hero" aria-label="Introducao de Dr. Remizio Junior">
+    <section className="vrj-hero" aria-label="Introdução a Dr. Remízio Júnior">
       <div className="vrj-hero__media-shell" aria-hidden="true">
-        <img
-          className="vrj-hero__image"
-          src={heroLogoImage}
-          alt=""
-        />
-      </div>
+        <picture className="vrj-hero__picture">
+          <img
+            className="vrj-hero__image"
+            src={heroLogoImage}
+            alt=""
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+          />
+        </picture>
 
-      <div className="vrj-hero__overlay" aria-hidden="true" />
+        <div className="vrj-hero__overlay" />
+      </div>
 
       <div className="vrj-hero__content reveal">
         <div className="vrj-hero__copy">
@@ -49,9 +54,9 @@ export default function VerticalHero() {
             {drRemizioJuniorContent.hero.subheadline}
           </p>
 
-          <ul className="vrj-hero__highlights" aria-label="Destaques do atendimento">
-            <li>Avaliação individual para entender o caso antes de indicar qualquer conduta.</li>
-            <li>Planejamento facial orientado por proporção, expressão e naturalidade.</li>
+          <ul className="vrj-hero__highlights" aria-label="Destaques do acompanhamento">
+            <li>Avaliação individual para compreender o caso antes de indicar qualquer abordagem.</li>
+            <li>Planeamento facial orientado por proporção, expressão e naturalidade.</li>
             <li>Orientação clara sobre etapas, indicação e acompanhamento.</li>
           </ul>
 
@@ -68,8 +73,8 @@ export default function VerticalHero() {
           </div>
 
           <p className="vrj-hero__note">
-            Atendimento particular com escuta, planejamento e foco em resultados
-            naturais, proporcionais e coerentes com o seu rosto.
+            Acompanhamento clínico com escuta, planeamento e foco em resultados
+            naturais, proporcionais e coerentes com cada rosto.
           </p>
         </div>
       </div>

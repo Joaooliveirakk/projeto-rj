@@ -8,11 +8,11 @@ export const buildWhatsAppUrl = (message) =>
 
 export const whatsappMessages = {
   heroSchedule:
-    'Olá, vim pelo site do Dr. Remízio Júnior e gostaria de agendar uma avaliação para procedimentos estéticos faciais.',
+    'Olá, cheguei ao site do Dr. Remízio Júnior e gostava de marcar uma consulta de avaliação para procedimentos de estética facial.',
   aboutAssessment:
-    'Olá, vim pela página do Dr. Remízio Júnior e gostaria de conversar sobre uma avaliação para entender qual procedimento facial faz mais sentido para mim.',
+    'Olá, cheguei à página do Dr. Remízio Júnior e gostava de falar sobre uma consulta de avaliação para perceber qual a abordagem facial mais adequada ao meu caso.',
   closingInfo:
-    'Olá, vim pelo site do Dr. Remízio Júnior e gostaria de receber mais informações sobre o atendimento e a melhor abordagem para o meu caso.',
+    'Olá, cheguei ao site do Dr. Remízio Júnior e gostava de receber mais informações sobre o acompanhamento clínico e sobre a abordagem mais adequada ao meu caso.',
 }
 
 export const brandConfig = {
@@ -22,7 +22,7 @@ export const brandConfig = {
   logo: logoMark,
   logoAlt: 'RJ | Remízio Júnior',
   footerTagline:
-    'Atendimento clínico, formação profissional e conteúdo autoral conectados pela atuação de Remízio Júnior.',
+    'Acompanhamento clínico, formação profissional e conteúdo autoral unidos pela atuação de Remízio Júnior.',
   copyrightSuffix: 'Todos os direitos da marca reservados. Desenvolvido por',
   developerLogo: '/ato-lockup-horizontal.svg',
   developerLogoAlt: 'ATO Sistemas em Movimento',
@@ -30,12 +30,12 @@ export const brandConfig = {
 
 export const contactLinks = {
   whatsappClinic: {
-    label: 'Agendar consulta pelo WhatsApp',
-    ariaLabel: 'Agendar consulta pelo WhatsApp',
+    label: 'Marcar consulta via WhatsApp',
+    ariaLabel: 'Marcar consulta via WhatsApp',
   },
   instagram: {
     href: 'https://www.instagram.com/dr.remiziojunior/',
-    label: 'Acompanhar no Instagram',
+    label: 'Seguir no Instagram',
     ariaLabel: 'Instagram de Remízio Júnior',
   },
 }
@@ -50,7 +50,7 @@ export const chromeConfig = {
 
 export const footerSections = [
   {
-    title: 'A Marca',
+    title: 'A marca',
     links: homeAnchors.map((anchor) => ({
       key: anchor.key,
       label: anchor.label,
@@ -59,7 +59,7 @@ export const footerSections = [
     })),
   },
   {
-    title: 'As Verticais',
+    title: 'As verticais',
     links: verticalRoutes.map((route) => ({
       key: route.key,
       label: route.title,

@@ -4,279 +4,279 @@ export const rjAcademyContent = {
   hero: {
     eyebrow: 'RJ Academy',
     leadParts: [
-      { text: 'Formacao online em ' },
-      { text: 'harmonizacao facial', highlight: true },
+      { text: 'Formação online em ' },
+      { text: 'harmonização facial', highlight: true },
       { text: ' com ' },
-      { text: 'metodo', highlight: true },
+      { text: 'método', highlight: true },
       { text: ', ' },
-      { text: 'criterio clinico', highlight: true },
+      { text: 'critério clínico', highlight: true },
       { text: ' e ' },
-      { text: 'seguranca', highlight: true },
-      { text: ' para profissionais da saude habilitados.' },
+      { text: 'segurança', highlight: true },
+      { text: ' para profissionais de saúde habilitados.' },
     ],
     vsl: {
       src: '',
       poster: null,
       type: 'iframe',
-      alt: 'Video de apresentacao do curso RJ Academy',
-      kicker: 'VSL principal',
-      placeholderTitle: 'Assista a apresentacao do RJ Academy',
+      alt: 'Vídeo de apresentação do curso RJ Academy',
+      kicker: 'Apresentação principal',
+      placeholderTitle: 'Assista à apresentação da RJ Academy',
       placeholderText:
-        'Use este espaco para a VSL principal com a oferta, o contexto do curso e o convite para inscricao.',
+        'Use este espaço para a apresentação principal da oferta, do contexto do curso e do convite à inscrição.',
     },
     notificationCards: [
       {
-        status: 'Feedback recorrente',
-        author: 'Biomedica habilitada',
+        status: 'Testemunho recorrente',
+        author: 'Biomédica habilitada',
         role: 'Turma online',
         message:
-          'A sequencia de avaliacao deixou o raciocinio muito mais claro e me tirou do improviso.',
+          'A sequência de avaliação tornou o raciocínio muito mais claro e ajudou-me a deixar de improvisar.',
       },
       {
-        status: 'Percepcao de valor',
+        status: 'Perceção de valor',
         author: 'Dentista',
-        role: 'Aluno RJ Academy',
+        role: 'Participante RJ Academy',
         message:
-          'O curso organiza ciencia, leitura facial e conduta de um jeito facil de aplicar no consultorio.',
+          'O curso organiza ciência, leitura facial e conduta de forma simples de aplicar em consulta.',
       },
       {
-        status: 'Seguranca clinica',
-        author: 'Medica',
-        role: 'Formacao continuada',
+        status: 'Segurança clínica',
+        author: 'Médica',
+        role: 'Formação contínua',
         message:
-          'O diferencial foi aprender a decidir com criterio antes da tecnica, e nao apenas decorar protocolos.',
+          'O maior diferencial foi aprender a decidir com critério antes da técnica, e não apenas memorizar protocolos.',
       },
     ],
-    feedbackEyebrow: 'Estrutura pronta para depoimentos validados',
+    feedbackEyebrow: 'Estrutura preparada para testemunhos validados',
     primaryAction: {
-      label: 'Garantir minha vaga',
+      label: 'Reservar lugar',
       href: '#purchase-placeholder',
     },
     secondaryAction: {
-      label: 'Conhecer o metodo RJ Con7pt',
+      label: 'Conhecer o método RJ Con7pt',
       href: '#metodo',
     },
-    microcopy: 'Curso destinado exclusivamente a profissionais da saude habilitados.',
+    microcopy: 'Curso destinado exclusivamente a profissionais de saúde habilitados.',
   },
 
   methodology: {
-    eyebrow: 'Metodo exclusivo',
+    eyebrow: 'Método exclusivo',
     title: 'RJ Con7pt',
     titleEmphasis: 'o protocolo autoral do Dr. Remizio.',
     intro:
-      'O RJ Con7pt foi desenvolvido pelo proprio Dr. Remizio para estruturar a tomada de decisao em harmonizacao facial. Em vez de enxergar tecnicas soltas, o aluno aprende uma sequencia de sete etapas que conecta avaliacao, planejamento, execucao e acompanhamento.',
-    highlightLabel: 'Por que isso converte',
+      'O RJ Con7pt foi desenvolvido pelo próprio Dr. Remizio para estruturar a tomada de decisão em harmonização facial. Em vez de olhar para técnicas isoladas, o formando aprende uma sequência de sete etapas que liga avaliação, planeamento, execução e acompanhamento.',
+    highlightLabel: 'Porque resulta',
     highlight:
-      'Quando a VSL apresenta um mecanismo proprio e inteligivel, a proposta do curso ganha clareza. O RJ Con7pt funciona como a ponte entre promessa e entrega pratica.',
+      'Quando a apresentação explica um mecanismo próprio e inteligível, a proposta do curso ganha clareza. O RJ Con7pt funciona como a ponte entre a promessa e a aplicação prática.',
     steps: [
       {
         number: '01',
-        title: 'Leitura do contexto clinico',
+        title: 'Leitura do contexto clínico',
         description:
-          'Entender queixa, objetivo, historico e expectativa antes de qualquer decisao tecnica.',
+          'Compreender a queixa, o objetivo, o histórico e a expectativa antes de qualquer decisão técnica.',
       },
       {
         number: '02',
-        title: 'Mapeamento anatomico',
+        title: 'Mapeamento anatómico',
         description:
-          'Reconhecer estruturas, zonas de risco e referencias essenciais para uma conduta segura.',
+          'Reconhecer estruturas, zonas de risco e referências essenciais para uma abordagem segura.',
       },
       {
         number: '03',
-        title: 'Diagnostico facial dirigido',
+        title: 'Diagnóstico facial dirigido',
         description:
-          'Observar proporcoes, sinais do envelhecimento e necessidades reais de cada face.',
+          'Observar proporções, sinais de envelhecimento e necessidades reais de cada rosto.',
       },
       {
         number: '04',
-        title: 'Construcao do plano',
+        title: 'Construção do plano',
         description:
-          'Definir estrategia, sequencia e combinacao de procedimentos com criterio individualizado.',
+          'Definir estratégia, sequência e combinação de procedimentos com critério individualizado.',
       },
       {
         number: '05',
-        title: 'Tecnica com previsibilidade',
+        title: 'Técnica com previsibilidade',
         description:
-          'Aplicar protocolos praticos conectando material, regiao, profundidade e naturalidade.',
+          'Aplicar protocolos práticos ligando material, região, profundidade e naturalidade.',
       },
       {
         number: '06',
-        title: 'Contencao de intercorrencias',
+        title: 'Contenção de intercorrências',
         description:
-          'Antecipar riscos, identificar sinais de alerta e agir com mais preparo diante de complicacoes.',
+          'Antecipar riscos, identificar sinais de alerta e agir com maior preparação perante complicações.',
       },
       {
         number: '07',
-        title: 'Pos-conduta e refinamento',
+        title: 'Pós-conduta e refinamento',
         description:
-          'Acompanhar o caso, revisar condutas e consolidar um padrao de melhora continua.',
+          'Acompanhar o caso, rever condutas e consolidar um padrão de melhoria contínua.',
       },
     ],
   },
 
   overview: {
-    eyebrow: 'Transformacao pratica',
-    title: 'O que voce passa',
-    titleEmphasis: 'a executar com mais seguranca.',
+    eyebrow: 'Transformação prática',
+    title: 'O que passa',
+    titleEmphasis: 'a fazer com mais segurança.',
     intro:
-      'A trilha do RJ Academy foi desenhada para tornar o aprendizado aplicavel desde a leitura inicial do caso ate a execucao tecnica e o acompanhamento clinico.',
+      'O percurso da RJ Academy foi desenhado para tornar a aprendizagem aplicável desde a leitura inicial do caso até à execução técnica e ao acompanhamento clínico.',
     pillars: [
       {
         icon: 'science',
-        title: 'Base cientifica objetiva',
+        title: 'Base científica objetiva',
         description:
-          'Anatomia, fisiologia e farmacologia aparecem como suporte real para a decisao clinica.',
+          'Anatomia, fisiologia e farmacologia surgem como suporte real para a decisão clínica.',
       },
       {
         icon: 'visibility',
-        title: 'Leitura facial com criterio',
+        title: 'Leitura facial com critério',
         description:
-          'Voce desenvolve um olhar mais estruturado para avaliar proporcoes, sinais e prioridades.',
+          'Desenvolve um olhar mais estruturado para avaliar proporções, sinais e prioridades.',
       },
       {
         icon: 'hub',
-        title: 'Metodo RJ Con7pt',
+        title: 'Método RJ Con7pt',
         description:
-          'A formacao organiza a pratica em uma sequencia clara para diagnosticar, planejar e conduzir.',
+          'A formação organiza a prática numa sequência clara para diagnosticar, planear e conduzir.',
       },
       {
         icon: 'workspace_premium',
         title: 'Conduta mais segura',
         description:
-          'Cada etapa reforca previsibilidade, naturalidade e prevencao de intercorrencias.',
+          'Cada etapa reforça previsibilidade, naturalidade e prevenção de intercorrências.',
       },
     ],
   },
 
   curriculum: {
-    eyebrow: 'Conteudo programatico',
-    title: 'Modulos do',
+    eyebrow: 'Conteúdo programático',
+    title: 'Módulos do',
     titleEmphasis: 'curso.',
     intro:
-      'O percurso parte dos fundamentos e avanca ate protocolos de aplicacao e gestao de intercorrencias. Cada modulo prepara a etapa seguinte.',
+      'O percurso parte dos fundamentos e avança até aos protocolos de aplicação e gestão de intercorrências. Cada módulo prepara a etapa seguinte.',
     modules: [
       {
         number: 1,
         title: 'Fundamentos de Anatomia Facial',
         description:
-          'Base anatomica essencial para a pratica segura em harmonizacao facial.',
+          'Base anatómica essencial para uma prática segura em harmonização facial.',
         topics: [
-          'Anatomia topografica da face',
-          'Planos de seguranca e zonas de risco',
-          'Vascularizacao e inervacao facial',
+          'Anatomia topográfica da face',
+          'Planos de segurança e zonas de risco',
+          'Vascularização e inervação facial',
         ],
       },
       {
         number: 2,
         title: 'Farmacologia Aplicada',
         description:
-          'Conhecimento dos materiais e substancias utilizados nos procedimentos.',
+          'Conhecimento dos materiais e substâncias utilizados nos procedimentos.',
         topics: [
-          'Acido hialuronico: propriedades e reologia',
-          'Toxina botulinica: mecanismo de acao',
-          'Bioestimuladores e suas indicacoes',
+          'Ácido hialurónico: propriedades e reologia',
+          'Toxina botulínica: mecanismo de ação',
+          'Bioestimuladores e respetivas indicações',
         ],
       },
       {
         number: 3,
-        title: 'Avaliacao e Leitura Facial',
+        title: 'Avaliação e Leitura Facial',
         description:
-          'Desenvolvimento de olhar clinico para planejamento individualizado.',
+          'Desenvolvimento do olhar clínico para um planeamento individualizado.',
         topics: [
-          'Analise de proporcoes e simetria',
-          'Envelhecimento facial: padroes e graus',
-          'Planejamento de tratamento por caso',
+          'Análise de proporções e simetria',
+          'Envelhecimento facial: padrões e graus',
+          'Planeamento de tratamento por caso',
         ],
       },
       {
         number: 4,
-        title: 'Protocolos de Aplicacao',
+        title: 'Protocolos de Aplicação',
         description:
-          'Tecnicas de aplicacao com foco em seguranca e resultado natural.',
+          'Técnicas de aplicação com foco na segurança e num resultado natural.',
         topics: [
-          'Tecnicas de preenchimento por regiao',
-          'Protocolos de toxina botulinica',
-          'Combinacao de tecnicas e sequenciamento',
+          'Técnicas de preenchimento por região',
+          'Protocolos de toxina botulínica',
+          'Combinação de técnicas e sequenciação',
         ],
       },
       {
         number: 5,
-        title: 'Gestao de Intercorrencias',
+        title: 'Gestão de Intercorrências',
         description:
-          'Preparacao para identificar, prevenir e manejar complicacoes.',
+          'Preparação para identificar, prevenir e abordar complicações.',
         topics: [
-          'Prevencao e identificacao de sinais de alerta',
-          'Protocolos de manejo imediato',
-          'Documentacao e acompanhamento pos-procedimento',
+          'Prevenção e identificação de sinais de alerta',
+          'Protocolos de intervenção imediata',
+          'Documentação e acompanhamento pós-procedimento',
         ],
       },
     ],
-    totalHours: 'Carga horaria total estimada: 40 horas de conteudo',
+    totalHours: 'Duração total estimada: 40 horas de conteúdo',
   },
 
   differentials: {
     eyebrow: 'Diferenciais',
-    title: 'Por que esta formacao',
-    titleEmphasis: 'ganha forca na decisao de compra.',
+    title: 'Porque esta formação',
+    titleEmphasis: 'ganha força na decisão de compra.',
     intro:
-      'A proposta do RJ Academy combina pratica clinica, didatica, metodo autoral e organizacao visual mais clara para sustentar a conversao da pagina.',
+      'A proposta da RJ Academy combina prática clínica, didática, método autoral e uma organização clara da informação para reforçar a decisão de inscrição.',
     items: [
       {
         icon: 'clinical_notes',
-        title: 'Pratica clinica real',
+        title: 'Prática clínica real',
         description:
-          'Conteudo construido por quem vive a harmonizacao facial no atendimento e nao apenas na teoria.',
+          'Conteúdo construído por quem vive a harmonização facial no acompanhamento e não apenas na teoria.',
       },
       {
         icon: 'school',
-        title: 'Didatica de formacao',
+        title: 'Didática de formação',
         description:
-          'Aulas estruturadas para acelerar entendimento, fixacao e aplicacao progressiva.',
+          'Aulas estruturadas para acelerar compreensão, fixação e aplicação progressiva.',
       },
       {
         icon: 'hub',
-        title: 'Metodo proprietario',
+        title: 'Método proprietário',
         description:
-          'O RJ Con7pt organiza o raciocinio do aluno e diferencia a oferta dentro da VSL.',
+          'O RJ Con7pt organiza o raciocínio do formando e diferencia a proposta ao longo da apresentação.',
       },
       {
         icon: 'verified',
-        title: 'Certificacao inclusa',
+        title: 'Certificação incluída',
         description:
-          'O curso entrega comprovacao de conclusao com carga horaria e conteudo programatico.',
+          'O curso inclui comprovativo de conclusão com duração total e conteúdo programático.',
       },
       {
         icon: 'devices',
-        title: 'Acesso flexivel',
+        title: 'Acesso flexível',
         description:
-          'Estude no seu ritmo, em diferentes dispositivos, com uma experiencia pensada para consumo online.',
+          'Estude ao seu ritmo, em diferentes dispositivos, com uma experiência pensada para formação online.',
       },
       {
         icon: 'shield_with_heart',
-        title: 'Seguranca como prioridade',
+        title: 'Segurança como prioridade',
         description:
-          'Toda a trilha reforca decisao responsavel, leitura de risco e manejo de intercorrencias.',
+          'Todo o percurso reforça decisão responsável, leitura de risco e gestão de intercorrências.',
       },
     ],
   },
 
   instructor: {
-    eyebrow: 'Criado por quem vive a pratica',
+    eyebrow: 'Criado por quem vive a prática',
     title: 'Dr. Remizio',
     titleEmphasis: 'Junior.',
     name: 'Remizio Junior',
     paragraphs: [
-      'Medico com atuacao em harmonizacao facial e estetica, Remizio Junior une pratica clinica diaria com experiencia em ensino e construcao de raciocinio tecnico para profissionais da saude.',
-      'Sua proposta dentro do RJ Academy e formar criterio. O foco nao esta apenas em ensinar tecnicas, mas em desenvolver um modo mais seguro e estrategico de avaliar, planejar e conduzir cada caso.',
+      'Médico com atuação em harmonização facial e estética, Remizio Junior alia prática clínica diária à experiência em ensino e à construção de raciocínio técnico para profissionais de saúde.',
+      'A sua proposta dentro da RJ Academy é formar critério. O foco não está apenas em ensinar técnicas, mas em desenvolver uma forma mais segura e estratégica de avaliar, planear e conduzir cada caso.',
     ],
     credentials: [
-      'Medico com atuacao em harmonizacao facial',
-      'Experiencia em docencia e formacao de profissionais',
-      'Criador do metodo RJ Con7pt',
+      'Médico com atuação em harmonização facial',
+      'Experiência em docência e formação de profissionais',
+      'Criador do método RJ Con7pt',
       'Fundador do ecossistema Universo RJ',
     ],
     quote:
-      'A tecnica ganha valor quando nasce de uma leitura correta do caso. O objetivo do RJ Academy e formar essa base de decisao.',
+      'A técnica ganha valor quando nasce de uma leitura correta do caso. O objetivo da RJ Academy é formar essa base de decisão.',
     image: {
       src: instructorPhoto,
       alt: 'Dr. Remizio Junior',
@@ -284,60 +284,60 @@ export const rjAcademyContent = {
   },
 
   targetAudience: {
-    eyebrow: 'Publico-alvo',
+    eyebrow: 'Público-alvo',
     title: 'Para quem o curso',
-    titleEmphasis: 'foi desenhado.',
+    titleEmphasis: 'foi concebido.',
     intro:
-      'O RJ Academy foi pensado para profissionais da saude que desejam iniciar ou aprofundar sua atuacao em harmonizacao facial com base tecnica, metodo e seguranca.',
+      'A RJ Academy foi pensada para profissionais de saúde que pretendem iniciar ou aprofundar a sua atuação em harmonização facial com base técnica, método e segurança.',
     eligible: [
-      'Medicos',
+      'Médicos',
       'Dentistas',
-      'Biomedicos com habilitacao em estetica',
-      'Farmaceuticos com habilitacao em estetica',
-      'Enfermeiros com especializacao em estetica',
+      'Biomédicos com habilitação em estética',
+      'Farmacêuticos com habilitação em estética',
+      'Enfermeiros com especialização em estética',
     ],
-    idealForLabel: 'Quando esta formacao faz mais sentido',
+    idealForLabel: 'Quando esta formação faz mais sentido',
     idealFor: [
-      'Quando voce quer sair da sensacao de tecnica solta e ganhar linha de raciocinio.',
-      'Quando deseja construir uma base mais segura antes de ampliar procedimentos.',
-      'Quando precisa transformar conhecimento teorico em conduta clinica aplicavel.',
+      'Quando faz sentido deixar de ver a técnica como algo solto e ganhar uma linha de raciocínio.',
+      'Quando se pretende construir uma base mais segura antes de ampliar procedimentos.',
+      'Quando é necessário transformar conhecimento teórico em conduta clínica aplicável.',
     ],
     disclaimerLabel: 'Nota importante',
     disclaimer:
-      'Este curso destina-se exclusivamente a profissionais da saude habilitados conforme legislacao vigente. O conteudo apresentado tem carater educativo e nao substitui a responsabilidade tecnica individual de cada profissional na sua pratica clinica.',
+      'Este curso destina-se exclusivamente a profissionais de saúde habilitados, de acordo com a legislação em vigor. O conteúdo apresentado tem caráter educativo e não substitui a responsabilidade técnica individual de cada profissional na sua prática clínica.',
   },
 
   certification: {
-    eyebrow: 'Certificacao e acesso',
-    title: 'O que o aluno',
-    titleEmphasis: 'recebe ao entrar.',
+    eyebrow: 'Certificação e acesso',
+    title: 'O que o formando',
+    titleEmphasis: 'recebe ao inscrever-se.',
     description:
-      'Ao concluir todos os modulos, o profissional recebe um certificado de conclusao e percorre uma trilha organizada para estudar com clareza e revisar o conteudo de forma objetiva.',
+      'Ao concluir todos os módulos, o profissional recebe um certificado de conclusão e percorre um percurso organizado para estudar com clareza e rever o conteúdo de forma objetiva.',
     details: [
-      'Carga horaria completa do curso',
-      'Conteudo programatico detalhado',
-      'Dados do profissional e data de conclusao',
-      'Valido como atividade complementar de formacao continuada',
+      'Duração total do curso',
+      'Conteúdo programático detalhado',
+      'Dados do profissional e data de conclusão',
+      'Válido como atividade complementar de formação contínua',
     ],
-    supportLabel: 'Entrega percebida',
-    supportTitle: 'Uma oferta que mostra formacao, metodo e aplicacao.',
+    supportLabel: 'Valor da formação',
+    supportTitle: 'Uma oferta que mostra formação, método e aplicação.',
     supportText:
-      'A nova composicao da pagina deixa explicito que a compra nao e apenas acesso a aulas, mas a uma metodologia autoral, certificacao e desenvolvimento de criterio clinico.',
+      'A página deixa claro que a inscrição não representa apenas acesso a aulas, mas também a uma metodologia autoral, certificação e desenvolvimento de critério clínico.',
   },
 
   closing: {
-    eyebrow: 'Inscricao',
-    title: 'Se a sua decisao e evoluir',
-    titleEmphasis: 'com metodo, este e o proximo passo.',
+    eyebrow: 'Inscrição',
+    title: 'Se a decisão é evoluir',
+    titleEmphasis: 'com método, este é o próximo passo.',
     description:
-      'Assista a VSL, conheca o RJ Con7pt e avance para uma formacao pensada para profissionais que querem mais seguranca, mais criterio e mais clareza na harmonizacao facial.',
+      'Assista à apresentação, conheça o RJ Con7pt e avance para uma formação pensada para profissionais que procuram mais segurança, critério e clareza na harmonização facial.',
     primaryAction: {
-      label: 'Garantir minha vaga',
+      label: 'Reservar lugar',
       href: '#purchase-placeholder',
-      ariaLabel: 'Ir para a pagina de compra do curso RJ Academy',
+      ariaLabel: 'Ir para a página de compra do curso RJ Academy',
     },
     secondaryAction: {
-      label: 'Voltar para o topo',
+      label: 'Voltar ao topo',
       href: '#hero',
     },
   },

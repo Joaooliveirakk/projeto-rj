@@ -60,7 +60,7 @@ function PremiumCard({ pillar, index }) {
     <Link
       to={pillar.route.path}
       className="frente-card-shell frente-card-link"
-      aria-label={`Acessar ${pillar.title}`}
+      aria-label={`Aceder a ${pillar.title}`}
     >
       {cardContent}
     </Link>

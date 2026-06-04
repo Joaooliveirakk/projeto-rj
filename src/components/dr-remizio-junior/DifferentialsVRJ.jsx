@@ -5,7 +5,7 @@ export default function DifferentialsVRJ() {
     <section className="vrj-differentials" aria-label="Diferenciais">
       <div className="vrj-differentials__container reveal">
         <div className="vrj-differentials__header">
-          <span className="vrj-kicker">Princípios do atendimento</span>
+          <span className="vrj-kicker">Princípios do acompanhamento</span>
           <h2 className="vrj-differentials__title">
             {drRemizioJuniorContent.differentials.titleStart}{' '}
             <em>{drRemizioJuniorContent.differentials.titleEmphasis}</em>

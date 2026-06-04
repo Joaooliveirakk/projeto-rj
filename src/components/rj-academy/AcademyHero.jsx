@@ -7,7 +7,7 @@ export default function AcademyHero() {
   const marqueeCards = [...hero.notificationCards, ...hero.notificationCards]
 
   return (
-    <section className="acad-hero" id="hero" aria-label="RJ Academy - Apresentacao do curso">
+    <section className="acad-hero" id="hero" aria-label="RJ Academy - Apresentação do curso">
       <div className="acad-hero__container">
         <div className="acad-hero__content">
           <div className="acad-hero__media">
@@ -35,7 +35,7 @@ export default function AcademyHero() {
                   <button
                     className="acad-hero__vsl-facade"
                     onClick={() => setVideoLoaded(true)}
-                    aria-label="Reproduzir video de apresentacao"
+                    aria-label="Reproduzir vídeo de apresentação"
                   >
                     {hero.vsl.poster && (
                       <img
@@ -56,7 +56,7 @@ export default function AcademyHero() {
 
                 {!hero.vsl.src && (
                   <div className="acad-hero__vsl-placeholder">
-                    <span className="acad-hero__vsl-placeholder-kicker">Em breve</span>
+                    <span className="acad-hero__vsl-placeholder-kicker">Disponível em breve</span>
                     <strong>{hero.vsl.placeholderTitle}</strong>
                     <p>{hero.vsl.placeholderText}</p>
                   </div>
@@ -89,7 +89,7 @@ export default function AcademyHero() {
             <div className="acad-hero__feedback">
               <span className="acad-hero__feedback-eyebrow">{hero.feedbackEyebrow}</span>
 
-              <div className="acad-hero__feedback-marquee" aria-label="Feedbacks de alunos em destaque">
+              <div className="acad-hero__feedback-marquee" aria-label="Testemunhos de formandos em destaque">
                 <div className="acad-hero__feedback-track">
                   {marqueeCards.map((card, index) => (
                     <article

@@ -48,7 +48,7 @@ export default function Footer() {
 
       <div className="footer__bottom">
         <p className="footer__copyright">
-          Copyright {brandConfig.copyrightYear} {brandConfig.legalName}.{' '}
+          © {brandConfig.copyrightYear} {brandConfig.legalName}.{' '}
           {brandConfig.copyrightSuffix}{' '}
           <img
             src={brandConfig.developerLogo}

@@ -10,7 +10,7 @@ export default function BrandClosing() {
   return (
     <section
       className="exploration"
-      id="contato"
+      id="contacto"
       ref={ref}
       aria-labelledby="exploration-heading"
     >
@@ -38,7 +38,7 @@ export default function BrandClosing() {
             <span>{hubClosingContent.primaryAction.label}</span>
           </a>
           <p className="exploration__microcopy reveal d4">
-            Escolha a frente mais útil para você agora e continue a navegação com mais clareza.
+            Escolha a área mais relevante neste momento e continue a navegar com mais clareza.
           </p>
         </div>
       </div>

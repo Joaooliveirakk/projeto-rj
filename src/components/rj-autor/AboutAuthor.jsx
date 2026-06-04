@@ -32,7 +32,7 @@ export default function AboutAuthor({ section }) {
           </div>
         </div>
 
-        <aside className="autor-about__visual" aria-label="Retrato autoral e trajetória do autor">
+        <aside className="autor-about__visual" aria-label="Retrato autoral e percurso do autor">
           <figure className="autor-about__figure reveal d2">
             <div className="autor-about__frame">
               <span className="autor-status-pill autor-about__photo-kicker">

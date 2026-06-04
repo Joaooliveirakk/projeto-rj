@@ -6,7 +6,7 @@ function BookMeta({ book }) {
     <div className="autor-library-card__meta">
       <span>{book.lineLabel}</span>
       {book.badge && <span>{book.badge}</span>}
-      <span>{book.yearPending ? 'Ano em definição' : book.year}</span>
+      <span>{book.yearPending ? 'Ano por definir' : book.year}</span>
     </div>
   )
 }
@@ -74,7 +74,7 @@ export default function BooksLibrary({ section, books }) {
                 )}
 
                 {book.credits.length > 0 && (
-                  <ul className="autor-library-card__credits" aria-label={`Créditos de ${book.title}`}>
+                  <ul className="autor-library-card__credits" aria-label={`Créditos da obra ${book.title}`}>
                     {book.credits.map((credit) => (
                       <li key={credit}>{credit}</li>
                     ))}

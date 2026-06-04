@@ -5,7 +5,7 @@ export default function FrentesVRJ() {
     <section className="vrj-services" aria-labelledby="frentes-vrj-heading">
       <div className="vrj-services__container">
         <div className="vrj-services__header reveal">
-          <span className="vrj-kicker">Frentes de cuidado</span>
+          <span className="vrj-kicker">Áreas de acompanhamento</span>
           <h2 id="frentes-vrj-heading" className="vrj-services__title">
             {drRemizioJuniorContent.services.titleStart}{' '}
             <em>{drRemizioJuniorContent.services.titleEmphasis}</em>
